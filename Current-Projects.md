@@ -2,8 +2,6 @@
 
 Right now, the team has got two main robots, the first one is Kauil for which the mechanics are already completed as well as the electronics and most of the programming, so it can be a platform for algorithm testing or trying to add other sensors. The second robot is Xaac, it is still at early stages of development and the main goal for it to fix some mobility problems we found while using Kauil, the idea is to port the electronic system and the programming from Kauil to Xaac. Next we list the tasks, that we think can lead us to accomplish our goals successfully.
 
-##Kauil
-
 * **Improve the odometry of the robot:** Implementation of the paper [_"Path following control for tracked vehicles based on slip-compensating odometry"_](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=4399228), in order to fix the accuracy of the odometry.
 
 * **Read the charge of the batteries:** Implement the programming needed on the STM32 in order to measure the voltage of each battery by using the circuit designed in the PCB Kauil v.2.
@@ -13,8 +11,6 @@ Right now, the team has got two main robots, the first one is Kauil for which th
 * **Add the IP cameras to the system:** Integrate to the system a way of manipulating and getting video from the IP cameras, by using the existing teleoperation node.
 
 * **Integrate a QR detection system:** Create the required ROS nodes to be able to decode QR codes from video input coming from various sources (including but not limited to the IP cameras).
-
-##Xaac
 
 * **Update the mechanical design:** Revisit the mechanical design of the robot, so the repository has exactly what will be assembled.
 
