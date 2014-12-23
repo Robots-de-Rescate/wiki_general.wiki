@@ -18,4 +18,4 @@ Here at Tecnológico de Monterrey Campus Estado de México the team's main robot
 
 * RoboCup (2008, 2011)
 * Torneo Mexicano de Robótica (2013, 2014)
-* Copa Intel (2014)
+* Copa Intel (2013)
