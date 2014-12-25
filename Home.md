@@ -26,7 +26,7 @@ Here at Tecnológico de Monterrey Campus Estado de México the team's main robot
 
 Anyone from CEM can be part of the team, there is no minimum amount of classes required to enter (not even a specific career, in fact non engineering related people are very welcome because we need better administrative handling and exposure to others), and even more important than any technical skill, the most important one is self-teaching, because most of the classes won't treat topics as deeply as the team requires, or not treat them at all, we expect team members to have the disposition to look for answers wherever possible and communicate with the team accordingly to solve problems.
 
-In a more technical aspect, the minimal requirements are a basic understanding of Git, Github (having an account) and Linux. Because the project is quite complex no one expects a full understanding of everything else but at least there must be interest to hear other's problems and try to provide ideas to solve them as a team. Depending on what the person is doing in the team there might be some specific required skills, but they will be described in the specific Project's page (see Team's Workflow).
+In a more technical aspect, the minimal requirements are a basic understanding of Git, Github (having an account) and Linux. Because the project is quite complex no one expects a full understanding of everything else but at least there must be interest to hear other's problems and try to provide ideas to solve them as a team. Depending on what the person is doing in the team there might be some specific required skills, but they will be described in the specific Project's page (see below).
 
 ## How does the team work?
 
@@ -36,7 +36,7 @@ The main idea is to work by projects to which people will be assigned, each proj
 
 This is not a place where just results are posted in the end, this should serve in a way as a binnacle for people working in a project, as well as an in depth description of the objective and scope of the project for other people, and once it successfully terminates the documentation created in the rest of the wiki should be sufficient to reuse or understand what was done with the project, making unnecessary to still have this project's page.
 
-So people who wish to join the team, should choose a project to work on from [here](https://github.com/Robots-de-Rescate/wiki_general/wiki/Current-Projects), or propose a new one to the teacher in charge, create a page for it (in case it doesn't exist already), work on the project reporting progress in this page, document the changes done so others can work on top of it an understand what was done, delete the project from the Current Projects page (maybe keeping the specific Project's page for historical reasons).
+So people who wish to join the team, should choose a project to work on from [here](https://github.com/Robots-de-Rescate/wiki_general/wiki/Current-Projects), or propose a new one to the teacher in charge, create a page for it (in case it doesn't exist already), work on the project reporting progress in this page, document the changes done so others can work on top of it an understand what was done (Documentation is a key point of the work in the team, undocumented work might as well go unnoticed), delete the project from the Current Projects page (maybe keeping the specific Project's page for historical reasons).
 
 ## How to join?
 
