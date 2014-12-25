@@ -19,3 +19,25 @@ Here at Tecnológico de Monterrey Campus Estado de México the team's main robot
 * RoboCup (2008, 2011)
 * Torneo Mexicano de Robótica (2013, 2014)
 * Copa Intel (2013)
+
+# Can I join?
+
+## Do I have what it's needed?
+
+Anyone from CEM can be part of the team, there is no minimum amount of classes required to enter (not even a specific career, in fact non engineering related people are very welcome because we need better administrative handling and exposure to others), and even more important than any technical skill, the most important one is self-teaching, because most of the classes won't treat topics as deeply as the team requires, or not treat them at all, we expect team members to have the disposition to look for answers wherever possible and communicate with the team accordingly to solve problems.
+
+In a more technical aspect, the minimal requirements are a basic understanding of Git, Github (having an account) and Linux. Because the project is quite complex no one expects a full understanding of everything else but at least there must be interest to hear other's problems and try to provide ideas to solve them as a team. Depending on what the person is doing in the team there might be some specific required skills, but they will be described in the specific Project's page (see Team's Workflow).
+
+## How does the team work?
+
+We intend to use GitHub as our main development platform not just for code, but also for electrical and mechanical designs, documentation, and communication between team members and the teacher in charge. This will automatically centralize the information of the whole team, and help interaction between people.
+
+The main idea is to work by projects to which people will be assigned, each project has an objective, requirements and priority for the team as a whole, people assigned to the project should report a status, and share the progress with the rest of the team (good and bad progress, in fact reporting bad progress is the best one can do to get feedback and other points of view from team members, this is mostly a research team and failures are to be expected). To accomplish this, we have created this wiki, and a page of [current projects](https://github.com/Robots-de-Rescate/wiki_general/wiki/Current-Projects) where a list of current projects can be found, here every project has it's own description page, and it will serve as a reporting space to the rest of the team members, progress, difficulties, or changes to the project itself must be written here for other people to see, in the case of people who require evaluation, the grade will be provided from the frequency and quality of the updates in this place.
+
+This is not a place where just results are posted in the end, this should serve in a way as a binnacle for people working in a project, as well as an in depth description of the objective and scope of the project for other people, and once it successfully terminates the documentation created in the rest of the wiki should be sufficient to reuse or understand what was done with the project, making unnecessary to still have this project's page.
+
+So people who wish to join the team, should choose a project to work on from [here](https://github.com/Robots-de-Rescate/wiki_general/wiki/Current-Projects), or propose a new one to the teacher in charge, create a page for it (in case it doesn't exist already), work on the project reporting progress in this page, document the changes done so others can work on top of it an understand what was done, delete the project from the Current Projects page (maybe keeping the specific Project's page for historical reasons).
+
+## How to join?
+
+To enter the team you must contact the teacher in charge Alejandro Aceves and be a student of the university, people can enter as "Servicio Becario" or "Estancia de investigación" (Which is a type of Topics).
