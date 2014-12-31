@@ -6,15 +6,15 @@ Kauil was developed to participate in Robocup 2008 in China, it is tries to prov
 
 Kauil is a tracked robot, the front has a compartment with the two motors (one for each track) and its respective encoders, on top of them the [Hokuyo](https://www.hokuyo-aut.jp/02sensor/07scanner/urg_04lx.html) laser scanner can be found, the middle contains the mechanical transmission and the rear has got a box with the man electronics, below it a compartment of batteries can be found and on top of it an [intel computer](http://www.intel.com/content/www/us/en/motherboards/desktop-motherboards/desktop-board-dn2800mt.html) handles the communications via wi-fi.
 
-![Overview of the robot](general-overview.png)
+![Overview of the robot](Kauil/general-overview.png)
 
 For details of the parts of the robot folow the links below:
 
-* [Battery compartment](battery-compartment.jpg)
-* [Transmission](transmission.jpg)
-* [Encoder attached to motor](encoder.jpg)
-* [Wireless interface](wireless-interface.jpg)
-* [Inside of electronics box](general-electronics.jpg)
+* [Battery compartment](Kauil/battery-compartment.jpg)
+* [Transmission](Kauil/transmission.jpg)
+* [Encoder attached to motor](Kauil/encoder.jpg)
+* [Wireless interface](Kauil/wireless-interface.jpg)
+* [Inside of electronics box](Kauil/general-electronics.jpg)
 
 The following sections will delve into specifics about the Mechanics, the Electronics with the firmware that runs on it, and the software running in the computers of the robot and the base station (mainly Linux configuration and ROS nodes).
 
