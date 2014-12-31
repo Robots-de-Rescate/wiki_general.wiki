@@ -1,6 +1,4 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!-- Created with Inkscape (http://www.inkscape.org/) -->
-
 <svg
    xmlns:dc="http://purl.org/dc/elements/1.1/"
    xmlns:cc="http://creativecommons.org/ns#"
@@ -8,15 +6,11 @@
    xmlns:svg="http://www.w3.org/2000/svg"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:xlink="http://www.w3.org/1999/xlink"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   sodipodi:docname="general-overview.svg"
-   viewBox="0 0 2730.6667 1536"
-   height="1536"
-   width="2730.6667"
-   inkscape:version="0.91+devel r"
+   id="svg4229"
    version="1.1"
-   id="svg4229">
+   width="2730.6667"
+   height="1536"
+   viewBox="0 0 2730.6667 1536">
   <metadata
      id="metadata4235">
     <rdf:RDF>
@@ -32,130 +26,94 @@
   <defs
      id="defs4233">
     <marker
-       inkscape:isstock="true"
-       style="overflow:visible;"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
        id="marker5704"
-       refX="0.0"
-       refY="0.0"
-       orient="auto"
-       inkscape:stockid="Arrow1Lend">
+       style="overflow:visible;">
       <path
-         transform="scale(0.8) rotate(180) translate(12.5,0)"
-         style="fill-rule:evenodd;stroke:#00ffff;stroke-width:1pt;stroke-opacity:1;fill:#00ffff;fill-opacity:1"
+         id="path5706"
          d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
-         id="path5706" />
+         style="fill-rule:evenodd;stroke:#00ffff;stroke-width:1pt;stroke-opacity:1;fill:#00ffff;fill-opacity:1"
+         transform="scale(0.8) rotate(180) translate(12.5,0)" />
     </marker>
     <marker
-       inkscape:isstock="true"
-       style="overflow:visible;"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
        id="marker5682"
-       refX="0.0"
-       refY="0.0"
-       orient="auto"
-       inkscape:stockid="Arrow1Lend">
+       style="overflow:visible;">
       <path
-         transform="scale(0.8) rotate(180) translate(12.5,0)"
-         style="fill-rule:evenodd;stroke:#00ffff;stroke-width:1pt;stroke-opacity:1;fill:#00ffff;fill-opacity:1"
+         id="path5684"
          d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
-         id="path5684" />
+         style="fill-rule:evenodd;stroke:#00ffff;stroke-width:1pt;stroke-opacity:1;fill:#00ffff;fill-opacity:1"
+         transform="scale(0.8) rotate(180) translate(12.5,0)" />
     </marker>
     <marker
-       inkscape:isstock="true"
-       style="overflow:visible;"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
        id="marker5672"
-       refX="0.0"
-       refY="0.0"
-       orient="auto"
-       inkscape:stockid="Arrow1Lend">
+       style="overflow:visible;">
       <path
-         transform="scale(0.8) rotate(180) translate(12.5,0)"
-         style="fill-rule:evenodd;stroke:#00ffff;stroke-width:1pt;stroke-opacity:1;fill:#00ffff;fill-opacity:1"
+         id="path5674"
          d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
-         id="path5674" />
+         style="fill-rule:evenodd;stroke:#00ffff;stroke-width:1pt;stroke-opacity:1;fill:#00ffff;fill-opacity:1"
+         transform="scale(0.8) rotate(180) translate(12.5,0)" />
     </marker>
     <marker
-       inkscape:isstock="true"
-       style="overflow:visible;"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
        id="marker5662"
+       style="overflow:visible;">
+      <path
+         id="path5664"
+         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
+         style="fill-rule:evenodd;stroke:#00ffff;stroke-width:1pt;stroke-opacity:1;fill:#00ffff;fill-opacity:1"
+         transform="scale(0.8) rotate(180) translate(12.5,0)" />
+    </marker>
+    <marker
+       style="overflow:visible;"
+       id="marker5646"
        refX="0.0"
        refY="0.0"
-       orient="auto"
-       inkscape:stockid="Arrow1Lend">
+       orient="auto">
       <path
          transform="scale(0.8) rotate(180) translate(12.5,0)"
          style="fill-rule:evenodd;stroke:#00ffff;stroke-width:1pt;stroke-opacity:1;fill:#00ffff;fill-opacity:1"
          d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
-         id="path5664" />
+         id="path5648" />
     </marker>
     <marker
-       inkscape:stockid="Arrow1Lend"
-       orient="auto"
-       refY="0.0"
-       refX="0.0"
-       id="marker5646"
        style="overflow:visible;"
-       inkscape:isstock="true"
-       inkscape:collect="always">
-      <path
-         id="path5648"
-         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
-         style="fill-rule:evenodd;stroke:#00ffff;stroke-width:1pt;stroke-opacity:1;fill:#00ffff;fill-opacity:1"
-         transform="scale(0.8) rotate(180) translate(12.5,0)" />
-    </marker>
-    <marker
-       inkscape:stockid="Arrow1Lend"
-       orient="auto"
-       refY="0.0"
-       refX="0.0"
        id="Arrow1Lend"
-       style="overflow:visible;"
-       inkscape:isstock="true">
+       refX="0.0"
+       refY="0.0"
+       orient="auto">
       <path
-         id="path4790"
-         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
+         transform="scale(0.8) rotate(180) translate(12.5,0)"
          style="fill-rule:evenodd;stroke:#00ff00;stroke-width:1pt;stroke-opacity:1;fill:#338000;fill-opacity:1"
-         transform="scale(0.8) rotate(180) translate(12.5,0)" />
+         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
+         id="path4790" />
     </marker>
     <marker
-       inkscape:stockid="Arrow1Lend"
-       orient="auto"
-       refY="0"
-       refX="0"
-       id="Arrow1Lend-6"
        style="overflow:visible"
-       inkscape:isstock="true">
+       id="Arrow1Lend-6"
+       refX="0"
+       refY="0"
+       orient="auto">
       <path
-         inkscape:connector-curvature="0"
-         id="path4790-7"
-         d="M 0,0 5,-5 -12.5,0 5,5 0,0 Z"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)"
          style="fill:#00ff00;fill-opacity:1;fill-rule:evenodd;stroke:#00ff00;stroke-width:1.00000003pt;stroke-opacity:1"
-         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 Z"
+         id="path4790-7" />
     </marker>
   </defs>
-  <sodipodi:namedview
-     inkscape:current-layer="svg4229"
-     inkscape:window-maximized="1"
-     inkscape:window-y="24"
-     inkscape:window-x="0"
-     inkscape:cy="729.29859"
-     inkscape:cx="1457.5654"
-     inkscape:zoom="0.31799088"
-     showgrid="false"
-     id="namedview4231"
-     inkscape:window-height="754"
-     inkscape:window-width="1280"
-     inkscape:pageshadow="2"
-     inkscape:pageopacity="0"
-     guidetolerance="10"
-     gridtolerance="10"
-     objecttolerance="10"
-     borderopacity="1"
-     bordercolor="#666666"
-     pagecolor="#ffffff" />
   <image
-     width="2730.6667"
-     height="1536"
-     preserveAspectRatio="none"
+     y="0"
+     x="0"
+     id="image4237"
      xlink:href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAgAAAQABAAD/7QA2UGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAABkcAmcAFGlz
 MlFyREt4aFhNaWo1SkpfNWFCAP/iC/hJQ0NfUFJPRklMRQABAQAAC+gAAAAAAgAAAG1udHJSR0Ig
 WFlaIAfZAAMAGwAVACQAH2Fjc3AAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAD21gABAAAA
@@ -3585,110 +3543,93 @@ JByqV+4pZ7w18iZuQ4n1N1tmVo3iZrEZku3z7FMRGZ4gyoqH4gA0AbxLFodTfkM34bRqBMm4km2S
 5/Xh4iLcqqA4vPU5W3mVMrhiRLKMRoziZSC+o3wW+IXoETlInqU3ESgl3+pUDERSJomSs3HtKI4N
 SqCNTDcAhKAl1EoNQ4eP/9k=
 "
-     id="image4237"
-     x="0"
-     y="0" />
+     preserveAspectRatio="none"
+     height="1536"
+     width="2730.6667" />
   <text
-     xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:40px;line-height:125%;font-family:Sans;-inkscape-font-specification:'Sans Bold';letter-spacing:0px;word-spacing:0px;fill:#00ffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;"
-     x="1720.1752"
-     y="1312.7231"
      id="text5237"
-     sodipodi:linespacing="125%"><tspan
-       sodipodi:role="line"
-       id="tspan5239"
-       x="1720.1752"
-       y="1312.7231"
-       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:48px;line-height:128.99999619%;font-family:Sans;-inkscape-font-specification:'Sans Bold';fill:#00ffff;">Electronics box</tspan></text>
-  <flowRoot
-     xml:space="preserve"
-     id="flowRoot5241"
-     style="fill:black;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linejoin:miter;stroke-linecap:butt;fill-opacity:1;font-family:'Droid Sans';font-style:normal;font-weight:normal;font-size:40px;line-height:125%;letter-spacing:0px;word-spacing:0px;-inkscape-font-specification:'Droid Sans';font-stretch:normal;font-variant:normal;"><flowRegion
-       id="flowRegion5243"
-       style="-inkscape-font-specification:'Droid Sans';font-family:'Droid Sans';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;"><rect
-         id="rect5245"
-         width="18.868465"
-         height="91.197586"
-         x="1584.951"
-         y="774.97186"
-         style="-inkscape-font-specification:'Droid Sans';font-family:'Droid Sans';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;" /></flowRegion><flowPara
-       id="flowPara5247"></flowPara></flowRoot>  <text
-     xml:space="preserve"
+     y="1312.7231"
+     x="1720.1752"
      style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:40px;line-height:125%;font-family:Sans;-inkscape-font-specification:'Sans Bold';letter-spacing:0px;word-spacing:0px;fill:#00ffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;"
-     x="2121.9663"
-     y="210.8884"
-     id="text5237-7"
-     sodipodi:linespacing="125%"><tspan
-       sodipodi:role="line"
-       x="2121.9663"
-       y="210.8884"
+     xml:space="preserve"><tspan
        style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:48px;line-height:128.99999619%;font-family:Sans;-inkscape-font-specification:'Sans Bold';fill:#00ffff;"
-       id="tspan5604">Battery compartment</tspan></text>
+       y="1312.7231"
+       x="1720.1752"
+       id="tspan5239">Electronics box</tspan></text>
+  <flowRoot
+     style="fill:black;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linejoin:miter;stroke-linecap:butt;fill-opacity:1;font-family:'Droid Sans';font-style:normal;font-weight:normal;font-size:40px;line-height:125%;letter-spacing:0px;word-spacing:0px;-inkscape-font-specification:'Droid Sans';font-stretch:normal;font-variant:normal;"
+     id="flowRoot5241"
+     xml:space="preserve"><flowRegion
+       style="-inkscape-font-specification:'Droid Sans';font-family:'Droid Sans';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;"
+       id="flowRegion5243"><rect
+         style="-inkscape-font-specification:'Droid Sans';font-family:'Droid Sans';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;"
+         y="774.97186"
+         x="1584.951"
+         height="91.197586"
+         width="18.868465"
+         id="rect5245" /></flowRegion><flowPara
+       id="flowPara5247"></flowPara></flowRoot>  <text
+     id="text5237-7"
+     y="210.8884"
+     x="2121.9663"
+     style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:40px;line-height:125%;font-family:Sans;-inkscape-font-specification:'Sans Bold';letter-spacing:0px;word-spacing:0px;fill:#00ffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;"
+     xml:space="preserve"><tspan
+       id="tspan5604"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:48px;line-height:128.99999619%;font-family:Sans;-inkscape-font-specification:'Sans Bold';fill:#00ffff;"
+       y="210.8884"
+       x="2121.9663">Battery compartment</tspan></text>
   <text
-     xml:space="preserve"
-     style="font-style:normal;font-weight:bold;font-size:40px;line-height:125%;font-family:Sans;letter-spacing:0px;word-spacing:0px;fill:#00ffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;-inkscape-font-specification:'Sans Bold';font-stretch:normal;font-variant:normal;"
-     x="795.6203"
-     y="1303.2889"
      id="text5608"
-     sodipodi:linespacing="125%"><tspan
-       sodipodi:role="line"
-       id="tspan5610"
-       x="795.6203"
+     y="1303.2889"
+     x="795.6203"
+     style="font-style:normal;font-weight:bold;font-size:40px;line-height:125%;font-family:Sans;letter-spacing:0px;word-spacing:0px;fill:#00ffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;-inkscape-font-specification:'Sans Bold';font-stretch:normal;font-variant:normal;"
+     xml:space="preserve"><tspan
+       style="font-size:42.66666667px;-inkscape-font-specification:'Sans Bold';font-family:Sans;font-weight:bold;font-style:normal;font-stretch:normal;font-variant:normal;fill:#00ffff;"
        y="1303.2889"
-       style="font-size:42.66666667px;-inkscape-font-specification:'Sans Bold';font-family:Sans;font-weight:bold;font-style:normal;font-stretch:normal;font-variant:normal;fill:#00ffff;">Intel computer</tspan></text>
+       x="795.6203"
+       id="tspan5610">Intel computer</tspan></text>
   <text
-     xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:40px;line-height:125%;font-family:Sans;-inkscape-font-specification:'Sans Bold';letter-spacing:0px;word-spacing:0px;fill:#00ffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-     x="119.50028"
-     y="281.24704"
      id="text5612"
-     sodipodi:linespacing="125%"><tspan
-       sodipodi:role="line"
-       id="tspan5614"
-       x="119.50028"
-       y="281.24704"
-       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:42.66666794px;font-family:Sans;-inkscape-font-specification:'Sans Bold';fill:#00ffff">Hokuyo Laser Scanner</tspan></text>
-  <text
-     xml:space="preserve"
+     y="281.24704"
+     x="119.50028"
      style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:40px;line-height:125%;font-family:Sans;-inkscape-font-specification:'Sans Bold';letter-spacing:0px;word-spacing:0px;fill:#00ffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-     x="314.08908"
-     y="453.23315"
-     id="text5612-7"
-     sodipodi:linespacing="125%"><tspan
-       sodipodi:role="line"
-       id="tspan5614-3"
-       x="314.08908"
-       y="453.23315"
-       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:42.66666794px;font-family:Sans;-inkscape-font-specification:'Sans Bold';fill:#00ffff">Transmission</tspan><tspan
-       sodipodi:role="line"
-       x="314.08908"
-       y="506.5665"
+     xml:space="preserve"><tspan
        style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:42.66666794px;font-family:Sans;-inkscape-font-specification:'Sans Bold';fill:#00ffff"
-       id="tspan5634">and motors</tspan></text>
+       y="281.24704"
+       x="119.50028"
+       id="tspan5614">Hokuyo Laser Scanner</tspan></text>
+  <text
+     id="text5612-7"
+     y="453.23315"
+     x="314.08908"
+     style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:40px;line-height:125%;font-family:Sans;-inkscape-font-specification:'Sans Bold';letter-spacing:0px;word-spacing:0px;fill:#00ffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     xml:space="preserve"><tspan
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:42.66666794px;font-family:Sans;-inkscape-font-specification:'Sans Bold';fill:#00ffff"
+       y="453.23315"
+       x="314.08908"
+       id="tspan5614-3">Transmission</tspan><tspan
+       id="tspan5634"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:42.66666794px;font-family:Sans;-inkscape-font-specification:'Sans Bold';fill:#00ffff"
+       y="506.5665"
+       x="314.08908">and motors</tspan></text>
   <path
-     style="fill:#00ffff;fill-rule:evenodd;stroke:#00ffff;stroke-width:4.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none;marker-end:url(#marker5672)"
-     d="M 641.52783,466.78695 1188.7133,627.16891"
      id="path5636"
-     inkscape:connector-curvature="0" />
+     d="M 641.52783,466.78695 1188.7133,627.16891"
+     style="fill:#00ffff;fill-rule:evenodd;stroke:#00ffff;stroke-width:4.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none;marker-end:url(#marker5672)" />
   <path
-     style="fill:#00ffff;fill-rule:evenodd;stroke:#00ffff;stroke-width:4.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none;marker-end:url(#marker5662)"
-     d="M 2434.0321,224.64164 2157.2946,507.66863"
      id="path5638"
-     inkscape:connector-curvature="0" />
+     d="M 2434.0321,224.64164 2157.2946,507.66863"
+     style="fill:#00ffff;fill-rule:evenodd;stroke:#00ffff;stroke-width:4.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none;marker-end:url(#marker5662)" />
   <path
-     style="fill:#00ffff;fill-rule:evenodd;stroke:#00ffff;stroke-width:4.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none;marker-end:url(#marker5646)"
-     d="M 1930.873,1274.9862 1707.5961,557.98453"
      id="path5640"
-     inkscape:connector-curvature="0" />
+     d="M 1930.873,1274.9862 1707.5961,557.98453"
+     style="fill:#00ffff;fill-rule:evenodd;stroke:#00ffff;stroke-width:4.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none;marker-end:url(#marker5646)" />
   <path
-     style="fill:#00ffff;fill-rule:evenodd;stroke:#00ffff;stroke-width:4.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none;marker-end:url(#marker5704)"
-     d="M 968.58123,1249.8283 1531.4905,441.629"
      id="path5642"
-     inkscape:connector-curvature="0" />
+     d="M 968.58123,1249.8283 1531.4905,441.629"
+     style="fill:#00ffff;fill-rule:evenodd;stroke:#00ffff;stroke-width:4.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none;marker-end:url(#marker5704)" />
   <path
-     style="fill:#00ffff;fill-rule:evenodd;stroke:#00ffff;stroke-width:4.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker5682)"
-     d="m 669.83052,268.66807 264.15853,6.28948"
      id="path5644"
-     inkscape:connector-curvature="0"
-     sodipodi:nodetypes="cc" />
+     d="m 669.83052,268.66807 264.15853,6.28948"
+     style="fill:#00ffff;fill-rule:evenodd;stroke:#00ffff;stroke-width:4.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker5682)" />
 </svg>
