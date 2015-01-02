@@ -8,7 +8,7 @@ Kauil is a tracked robot, the front has a compartment with the two motors (one f
 
 ![Overview of the robot](Kauil/general-overview.png)
 
-For details of the parts of the robot folow the links below:
+For detailed pictures of the parts of the robot follow the links below:
 
 * [Battery compartment](Kauil/battery-compartment.jpg)
 * [Transmission](Kauil/transmission.jpg)
@@ -23,5 +23,7 @@ The following sections will delve into specifics about the Mechanics, the Electr
 The mechanical design has a passive articulation in the middle that lets it adapt to the terrain it's traveling on. More detailed information can be found in the article [_"Mechanical Platform for the Mobility of a Rescue Robot"_](http://www.cem.itesm.mx/cms/kauil/index.php/proyecto/publicaciones/mechanical-platform-for-the-mobility-of-a-rescue-robot-pdf/detail).
 
 ## Electronics and firmware
+
+A PCB was specifically designed for the robot, it includes an STM32 discovery board as processing platform and has connectors that expose the main peripherals that would be required for use in a robot, such as SPI, I2C, ADC and several GPIO pins, the idea is that sensors will be added to this platform so all communications are done via the same ROS node and the code for the embedded system can be found in the same place, facilitating work between various people on the same code.
 
 ## Software for the computer
