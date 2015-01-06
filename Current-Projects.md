@@ -17,3 +17,6 @@ Right now, the team has got two main robots, the first one is Kauil for which th
 * **Implement low level electroinics on STM32:** Use the existing STM32 repository as reference, create a new one with code necessary for Xaac, this means implementing the communication with the sabertooth boards for speed control, and the kangroo boards for position control.
 
 * **Move the code for the Linux system:** Add a computer with Linux to the robot, and use the existing ROS code for Kauil to implement SLAM on Xaac.
+
+* **Replace the hard drive of Kauil:** Replace the hard drive of the intel computer that Kauil has for a solid state-drive for improving performance against physical shock.
+
