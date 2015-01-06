@@ -22,11 +22,15 @@ The mechanical design has a passive articulation in the middle that lets it adap
 
 ## Electronics and firmware
 
+![Description of electronics](Kauil/general-electronics-annotated.png)
+
 A printed circuit board (PCB) was specifically designed for the robot, it includes an STM32 discovery board as processing platform and has connectors that expose the main peripherals that would be required for use in a robot, such as SPI, I2C, ADC and several GPIO pins, the idea is that sensors will be added to this platform so all communications are done via the same ROS node and the code for the embedded system can be found in the same place, facilitating work between various people on the same code. Using this PCB we are able to read the encoders, control the speed of the motors, communicate via USB to the computer on the robot, power up the Hokuyo and two IP cameras, read the voltage level of each battery and alert when reaching dangerous levels. Schematics and layout of the PCB can be found in its own repository [here](https://github.com/Robots-de-Rescate/Kauil_PCB).
 
 For the speed control of the motors that move the tracks [MD03](http://www.robot-electronics.co.uk/htm/md03tech.htm) boards are used, they are controlled through I2C by the STM32 board using slim connectors to the PCB. The box has a pair of 30A fuses as recommended which are in series with the batteries.
 
-The robot can have up to 6 batteries, two for the motors each one connected directly to a motor through the MD03 boards (connectors are available to put two batteries per motor in parallel but it's discouraged because battery life could be reduced significantly), one for the computer, and two for the electronics on the system each of which power up a 12V to 5V [pololu](http://www.pololu.com/product/2110) switching regulator.
+![Description of electronics](Kauil/battery-connectors-annotated.png)
+
+The robot can have up to 6 batteries, two for the motors each one connected directly to a motor through the MD03 boards (connectors are available to put two batteries per motor in parallel but it's discouraged because battery life could be reduced significantly and can be risky), one for the computer, and two for the electronics on the system each of which power up a 12V to 5V [pololu](http://www.pololu.com/product/2110) switching regulator (it's important to note that thus far only the regulator 1 has been used, there has been no need to connect the second regulator, this is the reason why there's only one connector, if the two IP cameras were to be connected the second regulator must be used).
 
 The firmware of the microcontroller tries to be as modular as possible to allow multiple people to work collaboratively while understanding the parts that compose it, it's coded in C using some of the low level ST's peripheral libraries, it reads sensors and communicate with actuators, implements the communication via USB, and has a very basic scheduling systems to generate function calls at specific time intervals. For a more detailed explanation of the code we recommend reading information found in the [repository](https://github.com/Robots-de-Rescate/Kauil_STM32) itself.
 
