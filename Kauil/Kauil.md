@@ -35,3 +35,31 @@ The robot can have up to 6 batteries, two for the motors each one connected dire
 The firmware of the microcontroller tries to be as modular as possible to allow multiple people to work collaboratively while understanding the parts that compose it, it's coded in C using some of the low level ST's peripheral libraries, it reads sensors and communicate with actuators, implements the communication via USB, and has a very basic scheduling systems to generate function calls at specific time intervals. For a more detailed explanation of the code we recommend reading information found in the [repository](https://github.com/Robots-de-Rescate/Kauil_STM32) itself.
 
 ## Software for the computer
+
+Kauil uses two computers to work correctly, one of them is the one on board of the robot, this one connects wirelessly (via wi-fi) to the local network of the lab, the other one is the remote station from where the robot will be teleoperated, any computer correctly configured could serve as a remote station, in theory multiple remote stations could be implemented to control different parts of the robot.
+
+Both computers need to have ROS properly installed as well as an SSH client and server for debugging purposes, right now the operating system used is Ubuntu LTS 12.04 but because support for it is going to end soon, migration to a newer operating system is important.
+
+### Configuration of the computer on the robot
+
+This computer must meet the following requirements, when appropiate commands to install or set the configuration are shown too, where <ROS_distro> is replaced by the distribution of ROS being used (fuerte, groovy, indigo etc).
+
+* Hokuyo nodes for ROS.
+        sudo apt-get install ros-<ROS_distro>-laser-drivers
+* SSH server.
+        sudo apt-get install openssh-server
+
+* Hostname: robot
+* Wireless interface (for Ubuntu 12.04 [this](https://github.com/Robots-de-Rescate/Kauil_extras/tree/master/TEW-684UB) driver must be installed to use the TEW-684UB interface, Ubuntu 14.04 has this driver already in it).
+* Git
+        sudo apt-get install git
+
+* The Kauil_ROS repository must be cloned into the ~/fuerte_workspace folder
+        git clone https://github.com/Robots-de-Rescate/Kauil_ROS.git ~/fuerte_workspace
+
+* The ~/.bashrc file has to have the following lines in the end:
+    source /opt/ros/<ROS_distro>/setup.bash
+    export ROS_PACKAGE_PATH=~/fuerte_workspace:$ROS_PACKAGE_PATH
+    export ROS_WORKSPACE=~/fuerte_workspace
+    export ROS_HOSTNAME=robot.local
+    export ROS_MASTER_URI=http://robot.local:11311
