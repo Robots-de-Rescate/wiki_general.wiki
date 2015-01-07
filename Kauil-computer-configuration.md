@@ -18,7 +18,7 @@ The configuration required in each computer for Kauil to work is described below
         export ROS_HOSTNAME=`hostname`.local
         export ROS_MASTER_URI=http://robot.local:11311
 
-* **ROS workspace** The configuration above sets the ROS_Workspace to the folder `~/fuerte_workspace`, the content of this workspace in both computers is found on the [Kauil_ROS repository](https://github.com/Robots-de-Rescate/Kauil_ROS). We do this because we want all the ROS nodes creates by us to be in one place and to be able to launch them in any of the two computers so the decision of where will each node run is only a matter of choosing a specific .launch file from the [rosLaunch folder](https://github.com/Robots-de-Rescate/Kauil_ROS/tree/master/rosLaunch) on the repository. To clone the repository to the `~/fuerte_workspace` folder use the following command:
+* **ROS workspace:** The configuration above sets the ROS_Workspace to the folder `~/fuerte_workspace`, the content of this workspace in both computers is found on the [Kauil_ROS repository](https://github.com/Robots-de-Rescate/Kauil_ROS). We do this because we want all the ROS nodes creates by us to be in one place and to be able to launch them in any of the two computers so the decision of where will each node run is only a matter of choosing a specific .launch file from the [rosLaunch folder](https://github.com/Robots-de-Rescate/Kauil_ROS/tree/master/rosLaunch) on the repository. To clone the repository to the `~/fuerte_workspace` folder use the following command:
 
         git clone https://github.com/Robots-de-Rescate/Kauil_ROS.git ~/fuerte_workspace
 
@@ -38,6 +38,9 @@ After configuring the common setup for both computers, the computer on the robot
 
 * **Wireless interface** For Ubuntu 12.04 [this](https://github.com/Robots-de-Rescate/Kauil_extras/tree/master/TEW-684UB) driver must be installed to use the TEW-684UB interface, newer versions of the Linux kernel like the one on Ubuntu 14.04 have this driver already in it.
 
+* **Kauil extras:** this repository has some scripts to ease the automatic launch of the system, it must be cloned to the home repository using the following command:
+
+        git clone https://github.com/Robots-de-Rescate/Kauil_extras.git ~/Kauil_extras
 
 ### Configuration of the remote station
 
