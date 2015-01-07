@@ -2,7 +2,7 @@ The configuration required in each computer for Kauil to work is described below
 
 ### Configuration common to both computers
 
-* **Linux** Some Linux distribution supported by ROS must be installed, the one currently being used is Ubuntu 12.04 but because it's old and support for it is going to end soon, migration to a newer distribution is required.
+* **Linux:** Some Linux distribution supported by ROS must be installed, the one currently being used is Ubuntu 12.04 but because it's old and support for it is going to end soon, migration to a newer distribution is required.
 
 * **Git:** To install it use the following command:
 
