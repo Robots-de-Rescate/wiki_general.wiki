@@ -12,7 +12,7 @@ In México, the local version of Robocup is the Torneo Mexicano de Robótica arr
 
 # The team at CEM
 
-Here at Tecnológico de Monterrey Campus Estado de México the team's main robot is [Kauil](http://www.cem.itesm.mx/cms/kauil/) which was developed for RoboCup 2008 in China. But right now a new mechanical platform called Xaac is being developed which tries to improve the mobility and maneuverability of the robot as it will now have a pair of active flippers.
+Here at Tecnológico de Monterrey Campus Estado de México the team's main robot is [Kauil](Kauil) which was developed for RoboCup 2008 in China. But right now a new mechanical platform called Xaac is being developed which tries to improve the mobility and maneuverability of the robot as it will now have a pair of active flippers.
 
 **Competitions we've been to so far:** 
 
