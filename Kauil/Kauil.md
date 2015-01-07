@@ -2,11 +2,11 @@ Kauil was developed to participate in Robocup 2008 in China, it is tries to prov
 
 ##### Table of Contents  
 
-[General Description](https://github.com/Robots-de-Rescate/wiki_general/wiki/Kauil#general-description)
-[Mechanics](https://github.com/Robots-de-Rescate/wiki_general/wiki/Kauil#mechanics)
-[Electronics and firmware](https://github.com/Robots-de-Rescate/wiki_general/wiki/Kauil#electronics-and-firmware)
-[Software for the computer](https://github.com/Robots-de-Rescate/wiki_general/wiki/Kauil#software-for-the-computer)
-[How to quickly start the robot](https://github.com/Robots-de-Rescate/wiki_general/wiki/Kauil#how-to-quickly-start-the-robot)
+* [General Description](https://github.com/Robots-de-Rescate/wiki_general/wiki/Kauil#general-description)
+* [Mechanics](https://github.com/Robots-de-Rescate/wiki_general/wiki/Kauil#mechanics)
+* [Electronics and firmware](https://github.com/Robots-de-Rescate/wiki_general/wiki/Kauil#electronics-and-firmware)
+* [Software for the computer](https://github.com/Robots-de-Rescate/wiki_general/wiki/Kauil#software-for-the-computer)
+* [How to quickly start the robot](https://github.com/Robots-de-Rescate/wiki_general/wiki/Kauil#how-to-quickly-start-the-robot)
 
 ## General Description
 
@@ -58,6 +58,6 @@ If both computers are configured properly as described [here](Kauil-computer-con
 
 3. Connect the remote station to the same local network as the robot, open a terminal (ctrl+alt+t) and test the communication with the command `ping robot.local` if everything is right messages should start to appear constantly, use ctrl+c to stop it. If this works, use the command `ssh kauil_intel@robot.local`, it should ask for the password to create an SSH session and be able to control the computer on the robot remotely (the first time it will ask to add some keys). If any of these commands is not working, maybe the robot connected to a different local network than the remote station, if this is the case, then a monitor, mouse and keyboard can be connected to the computer on the robot to check this. If they are both connected to the right network then the problem is most likely the DNS resolution over the network, this can happen when using virtual machines in the remote station and not configuring the network interface of it correctly.
 
-4. Execute the command `sh ~/Kauil_extras/scripts/launchKauil.sh` over SSH, [this script](https://github.com/Robots-de-Rescate/Kauil_extras/blob/master/scripts/launchKauil.sh) locates the correct files on the `/dev` folder of the used hardware (currently the STM32 and the Hokuyo), sets environment variables for them and calls roslaunch with a [.launch file](https://github.com/Robots-de-Rescate/Kauil_ROS/blob/master/rosLaunch/robotKauil.launch) that runs the nodes for the robot using this information. If everything is working correctly no red errors should appear in the prompt.
+4. Execute the command `sh ~/Kauil_extras/scripts/launchKauil.sh` over SSH, this command will run [this script](https://github.com/Robots-de-Rescate/Kauil_extras/blob/master/scripts/launchKauil.sh) that locates the correct files on the `/dev` folder of the used hardware (currently the STM32 and the Hokuyo), sets environment variables for them and calls roslaunch with a [.launch file](https://github.com/Robots-de-Rescate/Kauil_ROS/blob/master/rosLaunch/robotKauil.launch) that runs the nodes for the robot using this information. If everything is working correctly no red errors should appear in the prompt.
 
 5. Open another terminal on the remote station (ctrl+alt+t) and execute the command `roslaunch ~/fuerte_workspace/rosLaunch/estacionRemota.launch`, this will open some windows like rviz, the first time on rviz click on add map, and choose the right topic in its parameters, then switch to the terminal window and use the arrows to move the robot, it should start moving and the map should start to update.
