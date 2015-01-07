@@ -20,3 +20,5 @@ Right now, the team has got two main robots, the first one is Kauil for which th
 
 * **Replace the hard drive of Kauil:** Replace the hard drive of the intel computer that Kauil has for a solid state-drive for improving performance against physical shock.
 
+* **Disable the GUI of Kauil:** The power consumption of the computer that kauil has, is limiting the time of operation of the robot, by disabling the GUI of the computer the power consumption could decrease.
+
