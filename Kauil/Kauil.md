@@ -1,4 +1,4 @@
-Kauil was developed to participate in Robocup 2008 in China, it is tries to provides as much mobility as possible without the need of any active flippers, it's mechanical design adapts to rough terrains passively making it much more simple and lowering its cost. The electrical design aims to be portable and provide an environment useful for testing new algorithms requiring a small amount of development effort.
+Kauil was developed to participate in Robocup 2008 in China, its mechanical design tries to provide as much mobility as possible without the need of any active flippers, it adapts to rough terrains passively making it much more simple and lowering its cost. The electrical design aims to be portable and provide an environment useful for testing new algorithms requiring a small amount of development effort.
 
 ##### Table of Contents  
 
