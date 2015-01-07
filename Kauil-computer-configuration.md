@@ -1,6 +1,8 @@
-The configuration required in each computer for Kauil to work is described below, some of the configuration is common to both systems and there is some specific to each. In any case when <ROS_distro> is used it must be replaced by the ROS distribution being used (fuerte, groovy, indigo etc.)
+Kauil uses two computers, one on the robot, and another one from where it will be controlled (remote station) this one can be any computer as long as it has Linux (either installed natively or using a virtual machine like VirtualBox or Parallels, when using a virtual machine care should be taken so that network can work properly with SSH, bridged mode works well most of the time).
 
-### Configuration common to both computers
+The configuration required in each computer for Kauil to work is described below, some of the configuration is common to both systems and there is some specific to each. In any case every time <ROS_distro> appears it must be replaced by the ROS distribution being used (fuerte, groovy, indigo etc.).
+
+## Configuration common to both computers
 
 * **Linux:** Some Linux distribution supported by ROS must be installed, the one currently being used is Ubuntu 12.04 but because it's old and support for it is going to end soon, migration to a newer distribution is required.
 
@@ -22,7 +24,7 @@ The configuration required in each computer for Kauil to work is described below
 
         git clone https://github.com/Robots-de-Rescate/Kauil_ROS.git ~/fuerte_workspace
 
-### Configuration of the computer on the robot
+## Configuration of the computer on the robot
 
 After configuring the common setup for both computers, the computer on the robot must also have the following configuration.
 
@@ -42,7 +44,7 @@ After configuring the common setup for both computers, the computer on the robot
 
         git clone https://github.com/Robots-de-Rescate/Kauil_extras.git ~/Kauil_extras
 
-### Configuration of the remote station
+## Configuration of the remote station
 
 The remote station can be any computer that is connected to the same local network than the robot either using a cable to the router, or via wi-fi. The configuration steps required are:
 
