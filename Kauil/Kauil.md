@@ -36,30 +36,37 @@ The firmware of the microcontroller tries to be as modular as possible to allow 
 
 ## Software for the computer
 
-Kauil uses two computers to work correctly, one of them is the one on board of the robot, this one connects wirelessly (via wi-fi) to the local network of the lab, the other one is the remote station from where the robot will be teleoperated, any computer correctly configured could serve as a remote station, in theory multiple remote stations could be implemented to control different parts of the robot.
+Kauil uses two computers to work correctly, one of them is the one on board of the robot, this one connects wirelessly (via wi-fi) to the local network of the lab, the other one is the remote station from where the robot will be teleoperated, any computer correctly configured could serve as a remote station, in theory multiple remote stations could be implemented to control different parts of the robot. Both computers use Ubuntu, so familiarity with the command line on Linux can be helpful, also Git is used as a version control system, and the recommended interface is the command line too.
 
-Both computers need to have ROS properly installed as well as an SSH client and server for debugging purposes, right now the operating system used is Ubuntu LTS 12.04 but because support for it is going to end soon, migration to a newer operating system is important.
+Both computers need to have [ROS properly installed](http://wiki.ros.org/ROS/Installation) the current distro being used is Fuerte (installation instructions specific to ROS fuerte can be found [here](http://wiki.ros.org/fuerte/Installation)), right now the operating system used is Ubuntu LTS 12.04 but because support for it is going to end soon, migration to a newer operating system is important, and because Fuerte is not available in newer operating systems, the ROS distribution should be updated too.
 
 ### Configuration of the computer on the robot
 
-This computer must meet the following requirements, when appropiate commands to install or set the configuration are shown too, where <ROS_distro> is replaced by the distribution of ROS being used (fuerte, groovy, indigo etc).
+This computer must meet the following requirements; when appropriate commands to install or set the configuration are shown too, where <ROS_distro> is replaced by the distribution of ROS being used (fuerte, groovy, indigo etc).
 
 * Hokuyo nodes for ROS.
+
         sudo apt-get install ros-<ROS_distro>-laser-drivers
+
 * SSH server.
+
         sudo apt-get install openssh-server
 
-* Hostname: robot
+* The hostname must be robot (see [how to change the hostname on Ubuntu](http://askubuntu.com/questions/9540/how-do-i-change-the-computer-name)), but it's important to note that because Ubuntu uses avahi (see [here](http://askubuntu.com/questions/4434/what-does-local-do)) when pinging or using ssh the actual hostname used is robot.local .
+
 * Wireless interface (for Ubuntu 12.04 [this](https://github.com/Robots-de-Rescate/Kauil_extras/tree/master/TEW-684UB) driver must be installed to use the TEW-684UB interface, Ubuntu 14.04 has this driver already in it).
 * Git
+
         sudo apt-get install git
 
 * The Kauil_ROS repository must be cloned into the ~/fuerte_workspace folder
+
         git clone https://github.com/Robots-de-Rescate/Kauil_ROS.git ~/fuerte_workspace
 
 * The ~/.bashrc file has to have the following lines in the end:
-    source /opt/ros/<ROS_distro>/setup.bash
-    export ROS_PACKAGE_PATH=~/fuerte_workspace:$ROS_PACKAGE_PATH
-    export ROS_WORKSPACE=~/fuerte_workspace
-    export ROS_HOSTNAME=robot.local
-    export ROS_MASTER_URI=http://robot.local:11311
+
+        source /opt/ros/<ROS_distro>/setup.bash
+        export ROS_PACKAGE_PATH=~/fuerte_workspace:$ROS_PACKAGE_PATH
+        export ROS_WORKSPACE=~/fuerte_workspace
+        export ROS_HOSTNAME=robot.local
+        export ROS_MASTER_URI=http://robot.local:11311
