@@ -2,15 +2,17 @@ The team uses GitHub as a platform over which team members can work on the proje
 
 # How do we use Git
 
-Git is famous for being able to adapt basically to any workflow you can imagine ([git-flow](http://nvie.com/posts/a-successful-git-branching-model/) is an example of an overly complex git workflow, that we don't use but can give some insight about the flexibility of Git), so just pulling and pushing does not provide a uniform way of working for the team and can be really problematic if people do things differently. This is why the following aspects are important:
+Git is famous for being able to adapt basically to any workflow you can imagine, so just pulling and pushing does not provide a uniform way of working for the team and can be really problematic if people do things differently. This is why the following aspects are important:
+
+* Once commits are upstream on the master branch, no reset hard changes can be done, if a breaking change was accidentally pushed, then a new commit fixing it should be pushed after as soon as possible, people should test what they are pushing to prevent this sort of situation.
+
+* Upstream branches are intended to be used for having different versions of the repository that concern everyone in the team, creating a branch for every team member's part of the project is NOT good, as this defeats the purpose of using Git for collaborating among team members. We think the size of each repository is not big enough to create upstream feature branches.
+
+* Tags can be used to mark stable points of the repository or to mark when we went to a robotics tournament.
 
 * We forbid any kind of upstream rebasing because this would require everyone to know how to recover from it to, if anyone is comfortable with rebasing, it must be used in a way that does not bother anyone else.
 
-* Once commits are upstream, no reset hard changes can be done, if a breaking change was accidentally pushed, then a new commit fixing it can be pushed after.
-
-* Upstream branches are intended to be used for having different versions of the repository that concern everyone in the team, creating a branch for every team member's part of the project is NOT good, as this defeats the purpose of using Git for collaborating among team members.
-
-* Tags can be used to mark stable points of the repository or to mark when we went to a robotics tournament.
+If you want to read further on how other projects use Git to gain some insight on its flexibility the [git-flow](http://nvie.com/posts/a-successful-git-branching-model/) is an example of a somewhat complex git workflow, the [github-flow](http://scottchacon.com/2011/08/31/github-flow.html) is the one GitHub itself uses internally as a company and is also much simpler.
 
 # How do we use GitHub
 
