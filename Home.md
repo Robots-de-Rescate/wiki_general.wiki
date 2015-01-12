@@ -40,6 +40,8 @@ The main idea is to work by projects to which people will be assigned, each proj
 
 To accomplish this, we have created this wiki, and a page of [current projects](https://github.com/Robots-de-Rescate/wiki_general/wiki/Current-Projects) where a list of current projects can be found, here every project has it's own description page, and it will serve as a reporting space to the rest of the team members, progress, difficulties, or changes to the project itself must be written here for other people to see, in the case of people who require evaluation, the grade will be provided from the frequency and quality of the updates in this place. This is not just a place where results are posted in the end, this should serve in a way as a binnacle for people working in a project, as well as an in depth description of the objective and scope of the project for other people, and once it successfully terminates the documentation created in the rest of the wiki or README pages should be sufficient to reuse or understand what was done with the project, making unnecessary to still have this project's page.
 
+A much more in depth explanation of how to work here can be found on the [team's workflow page](Workflow-of-the-team) please read it carefully if you are interested in joining.
+
 ## How to join?
 
 To enter the team you must contact the teacher in charge Alejandro Aceves and be a student of the university, people can enter as "Servicio Becario" or "Estancia de investigación" (Which is a type of Topics).
