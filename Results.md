@@ -2,4 +2,4 @@ This page lists other pages that document and summarize different tests that wer
 
 # Kauil
 
-Teleoperated SLAM tests (December 26, 2014)
+[Teleoperated SLAM tests](Testing-the-mapping-capabilities-of-Kauil-while-being-teleoperated) (December 26, 2014)
