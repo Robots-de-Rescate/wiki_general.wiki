@@ -17,4 +17,4 @@ It is recommended see all the content of these two tutorials for linux, because 
 ## ROS
 [ROS tutorial 1](http://wiki.ros.org/ROS/Tutorials)
 
-Note: These tutorials are just for knowing the basics. In the team's projects, there might be used some concepts that are not included in the tutorials.
+**Note**: These tutorials are just for knowing the basics. In the team's projects, there might be used some concepts that are not included in the tutorials.
