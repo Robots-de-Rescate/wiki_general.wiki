@@ -46,3 +46,13 @@ As it can be seen the error is not constant and can be as big as 70° at some po
 ### Simulation
 
 To be sure the hard iron effect was causing this error a simple simulation was done using a spreadsheet, pints were gathered to form a circle as in the article before, then a constant offset was added to the X and Y coordinates and then the arctan2 function was applied on them (this is what the STM32 currently does to calculate the angle of the compass before sending it to the computer) in the end we calculated the same difference between these measurements and the original angles, and it was plotted, the result was this:
+
+![Simulation](Error-on-STM32's-magnetometer/simulation.png)
+
+As it can be seen this shape approximates the one from the real data gathered from the compass supporting the assumption that this was caused by the hard iron effect, and reaffirming the urgency for a calibration procedure for the magnetometer.
+
+### Conclusion
+
+This test shows that there is a very high probability that the source of errors on the orientation of the robot is the hard iron effect, and can be fixed by implementing some of the known methods of calibration.  It's important to note that these results were not gathered from the robot, and they may vary when using the real robot, in any case embedding a fixed correction factor for every angle is not an option because conditions may vary as the project evolves, so the correct approach is to implement a calibration sequence on the robot. Once it's implemented a similar test to this one should be done, to show how it affects this kind of error, naturally testing on the actual robot (and not on the STM32 alone) would be even better because it is closer the the real scenario.
+
+It's also important to note that this might change when using another STM32, and that the one used isn't the one on board of the robot, but if there is such error in an STM32 alone it would be expected that the situation on the real robot would be at least equal or worse. To discard failures on this specific board, maybe this should be repeated on the actual STM32 used on the robot.
