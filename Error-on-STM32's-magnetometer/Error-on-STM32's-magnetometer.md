@@ -1,3 +1,5 @@
+**Date:** January 10, 2015
+
 The following experiments try to quantify the actual error on the orientation that the magnetometer induces on the mapping of the robot described on the previous [tests on SLAM](Testing-the-mapping-capabilities-of-Kauil-while-being-teleoperated) that use the magnetic compass as source of absolute orientation.
 
 The objective was to know if the source of the error could be the hard or soft iron distortion effects, or it might be a more serious thing like faulty hardware. To gain a better understanding on these common problems found when using a magnetometer read [this article](http://www.vectornav.com/support/library/magnetometer) related to it.
@@ -57,4 +59,4 @@ This test shows that there is a very high probability that the source of errors 
 
 It's also important to note that this might change when using another STM32, and that the one used isn't the one on board of the robot, but if there is such error in an STM32 alone it would be expected that the situation on the real robot would be at least equal or worse. To discard failures on this specific board, maybe this should be repeated on the actual STM32 used on the robot.
 
-The calculations made here, the plots and the data gathered can be found on the file [Data_and_simulation.xlsx](Error-on-STM32's-magnetometer/Data_and_simulation.xlsx) that is located on the same folder as this page on the repository for this wiki.
+The calculations made here, the plots and the data gathered can be found on the file [Data_and_simulation.xlsx](Error-on-STM32's-magnetometer/Data_and_simulation.xlsx) that is located on the same folder as this page on the repository for this wiki, it contains two sheets one for the simulation and another one for the experiments.
