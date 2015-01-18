@@ -2,4 +2,5 @@ This page lists other pages that document and summarize different tests that wer
 
 ### Kauil
 
+[STM32's magnetometer error quantification](Error-on-STM32's-magnetometer) (January 10, 2015)
 [Teleoperated SLAM tests](Testing-the-mapping-capabilities-of-Kauil-while-being-teleoperated) (December 26, 2014)
