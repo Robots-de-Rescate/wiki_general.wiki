@@ -16,7 +16,10 @@ For this test we used Kauil with batteries for almost everything except the comp
 |[Kauil_ROS](https://github.com/Robots-de-Rescate/Kauil_ROS)       | d9ef2459ea |
 |[Kauil_extras](https://github.com/Robots-de-Rescate/Kauil_extras) | d348444ba6 |
 
-**Note:** to see how the code on this repositories was at that time use the command `git checkout <SHA-1 hash>` on the local version of the repository and replace <SHA-1 hash> for the corresponding hash listed in the table.
+**Note:** to see how the code on this repositories was at that time use the command `git checkout <SHA-1 hash>` on the local version of the repository and replace `<SHA-1 hash>` for the corresponding hash listed in the table.
 
 ### Results
 
+The following image shows the resulting map created by the system, the red arrows represent the last 100 positions captured by the odometry algorithm and are inside the lab, the starting point was on the far left outside of the lab, in front of the biomedics lab, to the right the beginning of the hall can be seen too.
+
+![First test](Testing-the-mapping-capabilities-of-Kauil-while-being-teleoperated/Test1.png)
