@@ -2,7 +2,7 @@
 
 Right now, the team has got two main robots, the first one is Kauil for which the mechanics are already completed as well as the electronics and most of the programming, so it can be a platform for algorithm testing or trying to add other sensors. The second robot is Xaac, it is still at early stages of development and the main goal for it to fix some mobility problems we found while using Kauil, the idea is to port the electronic system and the programming from Kauil to Xaac. Next we list the tasks, that we think can lead us to accomplish our goals successfully.
 
-* **[Improve the odometry of Kauil](Project:-Improve-the-odometry-of-Kauil):** Calibration of the magnetometer and experimetal calculaton of the transmission constants, in order to fix the accuracy of the odometry.
+* **[Improve the odometry of Kauil](Project:-Improve-the-odometry-of-Kauil):** Calibration of the magnetometer and experimetal calculaton of the transmission constants, in order to fix the accuracy of the odometry. (low level C, STM32F3 microcontroller, ROS)
 
 * **Read the charge of the batteries:** Implement the programming needed on the STM32 in order to measure the voltage of each battery by using the circuit designed in the PCB Kauil v.2.
 
