@@ -32,7 +32,7 @@ In any case the best way the operator should use this would be to have a ROS lau
 
 Date: January 18, 2014
 
-No one is assigned to the project currently, but most of the objectives have already being laid out.
+No one is assigned to the project currently, but most of the objectives have already been laid out.
 
 --------
 
