@@ -16,7 +16,10 @@ For a more detailed information look at the datasheets:
 
 * **Before or after** a charge, discharge, or cycle, press BATT TYPE and MENU simultaneously to find the Data View screens.
 
-On Data View screens turn the dial to navigate trough the different data related to the battery.  
+On [Data View screens](Batteries/DataViewScreens.png) turn the dial to navigate trough the different data related to the battery.  
+
+An important data screen is the one that shows the voltages of individual cells, because if each cell has a different value, either the battery should be recharged inmediatly or the battery has a permanent damage. 
+
 
 ## How to charge the batteries 
 **Before charging the batteries:** Be sure the batteries needs to be charged by checking the battery status, because the battery life cycle is decreased every time the battery is being charged.
