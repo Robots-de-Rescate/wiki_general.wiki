@@ -1,5 +1,8 @@
 First of all, it is important to be aware of the damage that the batteries can cause if they aren't used properly, because the batteries can exploit and cause a fire. This batteries should be handled carefully and always have to be supervised when they are being used.
 
+
+![Computer Battery](<Batteries>/<ComputerBattery.png>)
+
 This graph represents the discharge tendency of a **11.1v 5000mAh** battery connected to the intel computer that kauil has, this battery is the most critical from all the other batteries because the computer consumes more energy than the motors or the electronics. This graph was obtained by making constant measurements on the PC battery while kauil was operating with the necessary ROS nodes to create a map.
 
 As additional information, the graph contains a formula that describes the discharge behaviour of the batteries. This formula could be used for calculating an approximation of the remaining time of the battery connected to the intel computer and prevent damage to the batteries.
