@@ -1,5 +1,7 @@
 **Date:** December 26, 2014
 
+
+
 The objective of these tests was to gather experimental data to be able to fix and improve the mapping procedure of the robot. Two main tests were executed, the first one to on a small but rather complex zone, the second one on a bigger but simpler zone to test other things like battery life, and alternatives to the local network of the lab.
 
 ## First test: Lab and its surroundings
@@ -53,6 +55,10 @@ The second instance of the test happens in the opposite direction, the resulting
 As it can be seen in the middle where the hallway turns slightly to the right, even though the map was being correctly done, the error on the orientation was enough to misalign one scan after the turn, after this the orientation of the rest of the map will be off by some degrees. When we reach the end of the hall, once again the wall to the left is not oriented correctly, it should be at 90 degrees with respect to the hall but it's not, instead it's located at about 120 degrees.
 
 Another thing that can be seen from these images is that tracks of Kauil are now being sensed by the Laser Scanner (small perpendicular lines in the middle of the hallway, that seem to be obstacles), this didn't happen on Test 1 but the reason for this is still unknown, maybe sensitivity of the sensor was changed, or it tilted downwards due to the vibration of the robot.
+
+![Battery discharge tendency](Testing-the-mapping-capabilities-of-Kauil-while-being-teleoperated/ComputerBattery.png)
+
+This graph represents the discharge tendency of a **11.1v 5000mAh** battery connected to the intel computer that kauil has, this battery is the most critical from all the other batteries because the computer consumes more energy than the motors or the electronics. The battery let us operate the robot for creating a map during 65 minutes, which is plenty of time for a competition. 
 
 ## Conclusions
 
