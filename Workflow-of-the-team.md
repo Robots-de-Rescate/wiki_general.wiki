@@ -12,6 +12,12 @@ Git is famous for being able to adapt basically to any workflow you can imagine,
 
 * We forbid any kind of upstream rebasing because this would require everyone to know how to recover from it to, if anyone is comfortable with rebasing, it must be used in a way that does not bother anyone else.
 
+* While working on kauil's computer or the remote station's computer, email and name should be specified everytime a commit is done. This should be done because neither the two computers has a configured name and email on git for identifying who made a commit if different people make commits on these computers. Every time you make a commit on kauil's computer or in the remote station computer use this:
+
+`git commit --am "Description of the commit" --author="Author Name <email@address.com>"`
+
+
+
 If you want to read further on how other projects use Git to gain some insight on its flexibility the [git-flow](http://nvie.com/posts/a-successful-git-branching-model/) is an example of a somewhat complex git workflow, the [github-flow](http://scottchacon.com/2011/08/31/github-flow.html) is the one GitHub itself uses internally as a company and is also much simpler.
 
 # How do we use GitHub
