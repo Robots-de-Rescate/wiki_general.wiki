@@ -30,6 +30,10 @@ But the idea of using GitHub goes beyond grouping repositories with code in an o
 
 The way we intend to implement this is through project pages, the [Current Projects](current-projects) page has a list of projects that need worked or are being worked on, every element of the list has is't own project page in which an in depth description of the project can be found, as well as required skills. When someone decides to start working on a project they should edit the page and add their names as responsible, then a progress section will be created where a a log of events relevant to the project will be written every time an update is relevant, they should report progress, or difficulties found while working on it, this should communicate important things to team members and the teacher even when no direct contact is available, but in any case oral communication won't replace logging the progress here because oral communication won't get to everyone, or won't be useful for other people who wish to contribute.
 
+# Working on STM32 repository
+So far we have been creating code in an organized way, by creating libraries for each application that the STM32 microcontroller does. By creating libraries, we are creating blocks of code that enable us to debug our code in an easier way, instead of having a lot of code on main.c,  If there is a new project to be developed on the STM32, it is required  create a library that contains functions that will be inserted on main.c
+
+
 # How and when to edit the wiki
 
 The purpose of using a wiki style of documentation is that any team member can contribute to it and also watch everyone's else work. This means everything here can be changed, for example this very page is not set in stone, if some improvements are found to be useful to the workflow they CAN an SHOULD be added to this same page, in order to make everyone aware of it, of course, this kind of changes in particular should be agreed upon beforehand between the team, in a meeting or with the teacher. And as this page, every other page can be modified when required, as long as good communication is held between team members things should run smoothly.
