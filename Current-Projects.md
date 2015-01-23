@@ -4,19 +4,21 @@ Right now, the team has got two main robots, the first one is Kauil for which th
 
 * **[Improve the odometry of Kauil](Project,-Improve-the-odometry-of-Kauil):** Calibration of the magnetometer and experimetal calculaton of the transmission constants, in order to fix the accuracy of the odometry. (low level C, STM32F3 microcontroller, ROS)
 
-* **[Read the charge of the batteries:](Project,-Monitor-battery-status-from-the-STM32)** Implement the programming needed on the STM32 in order to measure the voltage of each battery by using the circuit designed in the PCB Kauil v.2. (low level C, STM32F3 microcontroller, ROS, Python)
+* **[Read the charge of the batteries from the STM32:](Project,-Monitor-battery-status-from-the-STM32)** Implement the programming needed on the STM32 in order to measure the voltage of each battery by using the circuit designed in the PCB Kauil v.2. (low level C, STM32F3 microcontroller, ROS, Python)
 
-* **Read the temperature sensor:** Add to the code on the STM32 the required to read the sensor MLX90620, and update the ROS node to read from the STM32 and not an Arduino Mega.
+* **Read the temperature sensor from the STM32:** Add to the code on the STM32 the required to read the sensor MLX90620, and update the ROS node to read from the STM32 and not an Arduino Mega.
 
-* **Add the IP cameras to the system:** Integrate to the system a way of manipulating and getting video from the IP cameras, by using the existing teleoperation node.
+* **Add the IP cameras to Kauil through ROS:** Integrate to the system a way of manipulating and getting video from the IP cameras, by using the existing teleoperation node.
 
-* **Integrate a QR detection system:** Create the required ROS nodes to be able to decode QR codes from video input coming from various sources (including but not limited to the IP cameras).
+* **Integrate a QR detection system that works from ROS:** Create the required ROS nodes to be able to decode QR codes from video input coming from various sources (including but not limited to the IP cameras).
 
-* **Update the mechanical design:** Revisit the mechanical design of the robot, so the repository has exactly what will be assembled.
+* **Update the mechanical design of Xaac:** Revisit the mechanical design of the robot, so the repository has exactly what will be assembled.
 
-* **Implement low level electroinics on STM32:** Use the existing STM32 repository as reference, create a new one with code necessary for Xaac, this means implementing the communication with the sabertooth boards for speed control, and the kangroo boards for position control.
+* **Implement low level programming on STM32 for Xaac:** Use the existing STM32 repository as reference, create a new one with code necessary for Xaac, this means implementing the communication with the sabertooth boards for speed control, and the kangroo boards for position control.
 
 * **Move the code for the Linux system:** Add a computer with Linux to the robot, and use the existing ROS code for Kauil to implement SLAM on Xaac.
+
+* **Upgrade the distributions of ROS and Ubuntu:** Some of the components of the current code are outdated, it's important to check compatibility and try or best to upgrade.
 
 * **Replace the hard drive of Kauil:** Replace the hard drive of the intel computer that Kauil has for a solid state-drive for improving performance against physical shock.
 
