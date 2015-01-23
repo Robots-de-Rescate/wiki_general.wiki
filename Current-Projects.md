@@ -4,7 +4,7 @@ Right now, the team has got two main robots, the first one is Kauil for which th
 
 * **[Improve the odometry of Kauil](Project,-Improve-the-odometry-of-Kauil):** Calibration of the magnetometer and experimetal calculaton of the transmission constants, in order to fix the accuracy of the odometry. (low level C, STM32F3 microcontroller, ROS)
 
-* **[Read the charge of the batteries:](Project,-Monitor-battery-status-from-the-STM32)** Implement the programming needed on the STM32 in order to measure the voltage of each battery by using the circuit designed in the PCB Kauil v.2.
+* **[Read the charge of the batteries:](Project,-Monitor-battery-status-from-the-STM32)** Implement the programming needed on the STM32 in order to measure the voltage of each battery by using the circuit designed in the PCB Kauil v.2. (low level C, STM32F3 microcontroller, ROS, Python)
 
 * **Read the temperature sensor:** Add to the code on the STM32 the required to read the sensor MLX90620, and update the ROS node to read from the STM32 and not an Arduino Mega.
 
