@@ -6,7 +6,7 @@ Right now, the team has got two main robots, the first one is Kauil for which th
 
 * **[Read the charge of the batteries from the STM32:](Project,-Monitor-battery-status-from-the-STM32)** Implement the programming needed on the STM32 in order to measure the voltage of each battery by using the circuit designed in the PCB Kauil v.2. (low level C, STM32F3 microcontroller, ROS, Python)
 
-* **Read the temperature sensor from the STM32:** Add to the code on the STM32 the required to read the sensor MLX90620, and update the ROS node to read from the STM32 and not an Arduino Mega.
+* **[Read the temperature sensor from the STM32:](Project,-Read-the-temperature-sensor-from-the-STM32)** Add to the code on the STM32 the required to read the sensor MLX90620, and update the ROS node to read from the STM32 and not an Arduino Mega.
 
 * **Add the IP cameras to Kauil through ROS:** Integrate to the system a way of manipulating and getting video from the IP cameras, by using the existing teleoperation node.
 
@@ -23,4 +23,3 @@ Right now, the team has got two main robots, the first one is Kauil for which th
 * **Replace the hard drive of Kauil:** Replace the hard drive of the intel computer that Kauil has for a solid state-drive for improving performance against physical shock.
 
 * **Disable the GUI of Kauil:** The power consumption of the computer that kauil has, is limiting the time of operation of the robot, by disabling the GUI of the computer the power consumption could decrease.
-
