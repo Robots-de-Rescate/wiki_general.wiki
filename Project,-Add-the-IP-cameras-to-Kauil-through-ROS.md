@@ -1,6 +1,6 @@
 Currently Kauil has got two Foscam IP cameras, they are easily controllable through the web interface, but they are not well integrated with ROS or the rest of the system, which makes them unusable in real situations and with the rest of the system. This project aims to integrate these systems together.
 
-**People currently working on this:** Timothee [timgivois](https://github.com/timgivois).
+**People currently working on this:** Timothee [(timgivois)](https://github.com/timgivois).
 
 
 ### Proposed solution
