@@ -1,6 +1,8 @@
 #Current Projects
 
-Right now, the team has got two main robots, the first one is Kauil for which the mechanics are already completed as well as the electronics and most of the programming, so it can be a platform for algorithm testing or trying to add other sensors. The second robot is Xaac, it is still at early stages of development and the main goal for it to fix some mobility problems we found while using Kauil, the idea is to port the electronic system and the programming from Kauil to Xaac. Next we list the tasks, that we think can lead us to accomplish our goals successfully.
+Right now, the team has got two main robots, the first one is Kauil for which the mechanics are already completed as well as the electronics and most of the programming, so it can be a platform for algorithm testing or trying to add other sensors. The second robot is Xaac, it is still at early stages of development and the main goal for it to fix some mobility problems we found while using Kauil. Next we list the tasks, that we think can lead us to accomplish our goals successfully.
+
+If you are writing a new project page please use the [Project page template](Project-page-template) as an example, click on edit page and copy its source to a new one and modify it accordingly.
 
 * **[Improve the odometry of Kauil](Project,-Improve-the-odometry-of-Kauil):** Calibration of the magnetometer and experimetal calculaton of the transmission constants, in order to fix the accuracy of the odometry. (low level C, STM32F3 microcontroller, ROS)
 
