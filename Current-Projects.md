@@ -14,7 +14,7 @@ If you are writing a new project page please use the [Project page template](Pro
 
 * **[Integrate a QR detection system that works from ROS](Project,-Integrate-a-QR-detection-system-that-works-from-ROS):** Create the required ROS nodes to be able to decode QR codes from video input coming from various sources, including the IP cameras and webcams (ROS, C++ or Python).
 
-* **Update the mechanical design of Xaac:** Revisit the mechanical design of the robot, so the repository has exactly what will be assembled.
+* **[Update the mechanical design of Xaac](Project,-Update-the-mechanical-design-of-Xaac):** Revisit the mechanical design of the robot, so the repository has exactly what will be assembled. (CATIA, Physics)
 
 * **Implement low level programming on STM32 for Xaac:** Use the existing STM32 repository as reference, create a new one with code necessary for Xaac, this means implementing the communication with the sabertooth boards for speed control, and the kangroo boards for position control.
 
