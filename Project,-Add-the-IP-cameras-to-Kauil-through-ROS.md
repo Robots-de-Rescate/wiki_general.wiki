@@ -11,7 +11,7 @@ Also the image stream provided by the camera should be one that can be used by n
 
 In order to control the movement of the cameras we want to use the existing [teleoperation node](https://github.com/Robots-de-Rescate/Kauil_ROS/tree/master/teleoperation) and just add some new keys to it that publishes a camera topic with commands. The code that sends the packets MUST not be added to the teleoperation node because these are different things, we don't want failures of communicating with IP cameras to crash the movement of the actual robot, so this has to be done through a new topic that is published by teleoperation and listened by the new node in charge of talking to the cameras.
 
-In summary the new node should maybe receive the IPs of the cameras as arguments, subscribe to a *camera_commands* topic being published by the *teleoperation* node to listen keystrokes that should move the cameras, and also publish a topic *webcam_data" that uses the *transport image* package to send images over ROS messages.
+In summary the new node should maybe receive the IP of a camera as an argument, subscribe to a *camera_commands* topic being published by the *teleoperation* node to listen keystrokes that should move the cameras, and also publish a topic *webcam_data* that uses the *transport image* package to send images over ROS messages.
 
 ### Skills required
 
