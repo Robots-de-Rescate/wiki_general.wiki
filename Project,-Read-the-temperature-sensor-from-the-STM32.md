@@ -16,7 +16,7 @@ The current state of the protocol in charge of sending data via USB to ROS is no
 
 **C low level programming, STM32 development environment:** Familiarity with the current code on the STM32 is required to create a new module.
 
-**I2C protocol: ** Familiarity with the [I2C's protocol specification](http://www.nxp.com/documents/user_manual/UM10204.pdf) is advised in order to understand how to implement it and what to expect from datasheets from the sensor and the microcontroller's I2C peripheral.
+**I2C protocol:** Familiarity with the [I2C's protocol specification](http://www.nxp.com/documents/user_manual/UM10204.pdf) is advised in order to understand how to implement it and what to expect from datasheets from the sensor and the microcontroller's I2C peripheral.
 
 **ROS nodes:** To read data from the sensor on Linux, the existing ROS node that connects to the STM32 has to be modified, so knowing how to create nodes with publishers and subscribes is very useful.
 
