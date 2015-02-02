@@ -12,7 +12,7 @@ If you are writing a new project page please use the [Project page template](Pro
 
 * **[Add the IP cameras to Kauil through ROS:](Project,-Add-the-IP-cameras-to-Kauil-through-ROS)** Integrate to the system a way of manipulating and getting video from the IP cameras, by using the existing teleoperation node. (ROS, Python or C++)
 
-* **Integrate a QR detection system that works from ROS:** Create the required ROS nodes to be able to decode QR codes from video input coming from various sources (including but not limited to the IP cameras).
+* **[Integrate a QR detection system that works from ROS](Project,-Integrate-a-QR-detection-system-that-works-from-ROS):** Create the required ROS nodes to be able to decode QR codes from video input coming from various sources, including the IP cameras and webcams (ROS, C++ or Python).
 
 * **Update the mechanical design of Xaac:** Revisit the mechanical design of the robot, so the repository has exactly what will be assembled.
 
