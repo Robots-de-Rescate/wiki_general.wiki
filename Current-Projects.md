@@ -16,7 +16,7 @@ If you are writing a new project page please use the [Project page template](Pro
 
 * **[Upgrade the distributions of ROS and Ubuntu](Project,-Upgrade-the-distributions-of-ROS-and-Ubuntu):** Some of the components of the current code are outdated, it's important to check compatibility and try or best to upgrade.
 
-* **Replace the hard drive of Kauil:** Replace the hard drive of the intel computer that Kauil has for a solid state-drive for improving performance against physical shock.
+* **[Replace the hard drive of Kauil](Project,-Replace-the-hard-drive-of-Kauil):** Replace the hard drive of the intel computer that Kauil has for a solid state-drive for improving performance against physical shock.
 
 * **Modify the boot process of Kauil:** The power consumption of the computer that kauil has, is limiting the time of operation of the robot, by disabling the GUI of the computer the power consumption could decrease.
 
