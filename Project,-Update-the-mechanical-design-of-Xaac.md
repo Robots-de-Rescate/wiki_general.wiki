@@ -4,7 +4,9 @@ Right now the mechanical design of Xaac suffers from some problems related to ho
 
 ### Proposed solution:
 
-All assembly parts have to be added to the CATIA design, this includes bolts, nuts, supporting pieces, Ls etcetera, so that the assembly procedure can be tested in software before manufacturing all the pieces. Also the transmission design should be reconsidered, to maybe implement some of the characteristics from the paper [Plasma-RX: Autonomous Rescue robots](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=4913305) to reduce weight and simplify the transmission design.
+All assembly parts have to be added to the CATIA design, this includes bolts, nuts, supporting pieces, etcetera, so that the assembly procedure can be tested in software before manufacturing all the pieces. Also the transmission design should be reconsidered, to maybe implement some of the characteristics from the paper [Plasma-RX: Autonomous Rescue robots](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=4913305) to reduce weight and simplify the transmission design.
+
+Also all the electronics were let at a side when doing the original design, we need to fix this and find appropriate spots for the battery packs (which make them accessible to remove them and change them when charging is required), the 2 [sabertooth](http://www.dimensionengineering.com/products/sabertooth2x60) boards (one of them with a [Kangaroo](http://www.dimensionengineering.com/products/kangaroo) board attached), encoders and the main PCB that will be based upon the one found on Kauil but might need some changes that in the end will make it slightly bigger than the Kauil V2 PCB.
 
 ### Skills required:
 
