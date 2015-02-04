@@ -14,7 +14,7 @@ In any case the best way the operator should use this would be to have a ROS lau
 
 ### Skills required
 
-**C low level programming, STM32 develompent environment:** Both of the solutions proposed require changes on the low level communication to the STM32 board, the approach to make all the compensation on the microcontroller would require more low level programming work though. 
+**C low level programming, STM32 develompent environment:** Both of the solutions proposed require changes on the low level communication to the STM32 board, the approach to make all the compensation on the microcontroller would require more low level programming work though. The [STM32 tutorial section](https://github.com/Robots-de-Rescate/wiki_general/wiki/Tutorials#stm32) will help you get started with this.
 
 **ROS (Creating nodes, launch files):** To implement this several nodes need to be created and other existing ones need to be changed, also a new launch file has to be created so familiarity with the xml syntax they use can help.
 
