@@ -27,7 +27,7 @@ The proposal is to create a new *Batteries* module for the STM32 that monitors t
 
 ### Skills required
 
-**C low level programming, STM32 develompent environment:** Almost all of the workload for the project will be on programming the microcontroller which requires C programming at a low level, understanding STM32's repository (what modules are and how to create one) and knowing how to develop for the STM32, knowing how STM32F3 family of microcontrllers work can help but it is always expected that people will refer to ST's datasheet and reference manuals for help on the chip.
+**C low level programming, STM32 develompent environment:** Almost all of the workload for the project will be on programming the microcontroller which requires C programming at a low level, understanding STM32's repository (refer to the [STM32 tutorial section](https://github.com/Robots-de-Rescate/wiki_general/wiki/Tutorials#stm32) to get more information) and knowing how to develop for the STM32, knowing how STM32F3 family of microcontrllers work can help but it is always expected that people will refer to ST's datasheet and reference manuals for help on the chip.
 
 **Basic ROS:** The node that receives data from the STM32 already exists but will have to be modified so that it correctly interprets data from the batteries and publishes a topic with this information.
 
