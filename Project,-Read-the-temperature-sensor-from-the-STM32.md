@@ -14,7 +14,7 @@ The current state of the protocol in charge of sending data via USB to ROS is no
 
 ### Required skills
 
-**C low level programming, STM32 development environment:** Familiarity with the current code on the STM32 is required to create a new module.
+**C low level programming, STM32 development environment:** Familiarity with the current code on the STM32 is required to create a new module, to get started please read the [STM32 tutorial section](https://github.com/Robots-de-Rescate/wiki_general/wiki/Tutorials#stm32).
 
 **I2C protocol:** Familiarity with the [I2C's protocol specification](http://www.nxp.com/documents/user_manual/UM10204.pdf) is advised in order to understand how to implement it and what to expect from datasheets from the sensor and the microcontroller's I2C peripheral.
 
