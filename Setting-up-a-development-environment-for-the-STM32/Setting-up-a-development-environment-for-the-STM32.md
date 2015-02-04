@@ -16,25 +16,25 @@ Note: Right now the default development plataform is Keil, so people using Linux
 
 - Open the file KauilSTM32Firmware.uvproj, Keil should launch automatically and create some files and folders.
 - Go to "Target options" in the icon with a magic wand
-![Target options](README.img/SetupWindows1.jpg)
+![Target options](Setting-up-a-development-environment-for-the-STM32/SetupWindows1.jpg)
 
 - In the debug tab select "ST-Link Debugger":
-![ST-Link Debugger](README.img/SetupWindows2.jpg)
+![ST-Link Debugger](Setting-up-a-development-environment-for-the-STM32/SetupWindows2.jpg)
 
 - Click on the Settings button:
-![Settings](README.img/SetupWindows3.jpg)
+![Settings](Setting-up-a-development-environment-for-the-STM32/SetupWindows3.jpg)
 
 - Change the port to SW:
-![SW](README.img/SetupWindows4.jpg)
+![SW](Setting-up-a-development-environment-for-the-STM32/SetupWindows4.jpg)
 
 - In the Flash Download tab click the add button:
-![Flash Download](README.img/SetupWindows5.jpg)
+![Flash Download](Setting-up-a-development-environment-for-the-STM32/SetupWindows5.jpg)
 
 - Select STM32F3xx Flash and click Add, then click the Ok button:
-![STM32F3xx Flash](README.img/SetupWindows6.jpg)
+![STM32F3xx Flash](Setting-up-a-development-environment-for-the-STM32/SetupWindows6.jpg)
 
 - Finally on the Utilities tab select the ST-Link Debugger, then click Ok:
-![ST-Link Debugger](README.img/SetupWindows7.jpg)
+![ST-Link Debugger](Setting-up-a-development-environment-for-the-STM32/SetupWindows7.jpg)
 
 Now you should be able to build, download and debug the latest firmware on the STM32, by using the respective buttons on the main toolbar. The file KauilSTM32Firmware.uvopt should store the debugging configuration for the next time.
 
