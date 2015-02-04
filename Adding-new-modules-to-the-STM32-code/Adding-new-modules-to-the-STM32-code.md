@@ -33,7 +33,7 @@ Now write the code for the module and have fun debugging :)
 
 ### Adding a new module using Linux:
 
-To add a new module on Linux it's enough to create the folder and add the .c and .h files as described in the introduction, the make file will find them and compile and link them automatically. But, because Linux is not the main development platform we have to follow the [windows procedure](https://github.com/Robots-de-Rescate/wiki_general/wiki/Adding-new-modules-to-the-STM32-code#adding-a-new-module-using-windows) using a windows machine or Keil installed with wine in order to update the project files, otherwise the rest of the team using windows won't be able to compile nor link your code.
+To add a new module on Linux just create the folder and add the .c and .h files as described in the introduction, the make file will find them and compile and link them automatically. But, because Linux is not the main development platform you have to follow the [windows procedure](https://github.com/Robots-de-Rescate/wiki_general/wiki/Adding-new-modules-to-the-STM32-code#adding-a-new-module-using-windows) using a windows machine or Keil installed through [Wine](https://www.winehq.org/) in order to update the project files, otherwise the rest of the team using windows won't be able to compile nor link your code.
 
 
 Coding standards
