@@ -1,0 +1,35 @@
+Xaac uses different motor control boards than Kauil, because of this we require new modules for the STM32 code that enable us to control them via ROS as we did before with Kauil. Xaac will use 2 2x60 [sabertooth](http://www.dimensionengineering.com/products/sabertooth2x60) boards to control the speed of the 4 motors, but because 2 of them correspond to the flippers, thy actually need position control and not just speed control for this 2 [Kangaroo](http://www.dimensionengineering.com/products/kangaroo) boards are attached to the sabertooth boards that control these motors, they receive feedback from quadrature encoders and let us just send position commands to them and the motors will move accordingly.
+
+**People currently working on this**: Luis Atl ([LuisAtl](https://github.com/LuisAtl)).
+
+### Proposed solution:
+
+The Kauil_STM32 repository has to be forked to a new Xaac_STM32 repositry where the new code is to be added. There, new modules should be created to create the boards. Because the way we are going to use these boards is still not fixed, we should test diferent approaches while doing the code, to adapt the electronic design of Kauil correctly to Xaac, here we propose two different approaches regarding the boards connected to the main tracks, each with advantages and disadvantages that should be tested during the development of this project.
+
+The first approach is to connect the STM32 to one sabertooth directly via USART to control the output voltage that goes into the motors that control each track, this should somewhat control the speed of the robot, it won't be held constant with changes in orientation for example but the MD03 boards do this and so far it has been enough. Then the encoders will be connected to the STM32 and will be read using the [Encoders module](https://github.com/Robots-de-Rescate/Kauil_STM32/tree/master/Source/Encoders) from Kauil that uses interrupts to count pulses as they happen, if we do this we will have to put encoder connectors on the PCB.
+
+The other approach is to put a Kangaroo board on the Sabertooth board that move both tracks, and connect the encoders of the motors to the Kangaroo board and not he PCB, this will free the PCB from these two connectors which can help with space distribution of components, also the Kangaroo board has a mode for speed control so speed can be constant even when going up hills (this is not required in any way by the mapping algorithm but can provide more control over the way the robot moves), special commands for tracked vehicles, and allows us to read a differential position measurement from the encoder (see the section "Simplified Serial Commands" of the [Kangaroo board manual](http://www.dimensionengineering.com/datasheets/KangarooManual.pdf)). In exchange for all these functionalities we will have to slow down some things like readings from encoders, because while before we counted the pulses directly from the STM32, and we could poll it from the USB every 10ms, now we have to wait for the messages to arrive from the Kangaroo board which if using the packet mode and at the default of 9600 baud would take roughly 20ms to query both motors this would significantly worsen our latency to read the encoders and might even make us miss complete revolutions on the encoders.
+
+To test this second approach the packetized version of the communication is strongly suggessted because lets represent much more values with the least amount of bytes, the simple serial can vary a lot from command to command because it uses plain text. Also the baudrate should be configured to something faster than 9600 baud to reduce latency. After the implementation is done we should test that we are actually reading data correctly without missing pulses or revolutions.
+
+Finally we need to implement the other Kangaroo board as a position control system, so that we can position precisely the angle on the flippers, for this most of the code of the speed control for the tracks can be reused but nevertheless it must be on another module to separate the functions that will control the flippers from those that will control the movement of Xaac. Maybe a "Kangaroo board" module can be added which abstracts the communication protocol, and then it will be used by two new modules "Flippers" and "Motors".
+
+Resulting from this project we should have a pretty good idea of how the connections of this board will be to Xaac's PCB, if we are using the packetized version of the communication then we might only need one USART port and one connector on the PCB for all, or maybe we will require several connectors to two USART ports with connectors to the encoders, things may vary a lot depending on the progress of the tests.
+
+### Skills required:
+
+**Low level C programming:** Familiarity with C programming is required, as well as being able to read existing C code.
+
+**Understanding of the STM32 framework:** You need to be comftable developing for the STM32 or willing to learn how to do so, because you should configure a working workspace and understand how modules are created and work together on the existing [Kauil_STM32](https://github.com/Robots-de-Rescate/Kauil_STM32) project, this means knowing how to compile and debug programs on the board. Also disposal to read several documentation files for the STM32 microcontroller is veryy useful.
+
+**[Kangaroo](http://www.dimensionengineering.com/products/kangaroo) and [Sabertooth](http://www.dimensionengineering.com/products/sabertooth2x60) boards documentation:** Reading the [Sabertooth manual](http://www.dimensionengineering.com/datasheets/Sabertooth2x60.pdf), the [Kangaroo manual](http://www.dimensionengineering.com/datasheets/KangarooManual.pdf) and the [Kangaroo packet serial reference](http://www.dimensionengineering.com/datasheets/KangarooPacketSerialReference.pdf) is a must for anyone that is trying to implement this in code for the STM32 board.
+
+### Relevant repositories, or sections of code
+
+[Kauil_STM32 repo](https://github.com/Robots-de-Rescate/Kauil_STM32/tree/master/Source): This repository should serve as a starting point to work on these boards, it can be either forked or cloned to create a version for Xaac.
+
+[MD03 module on Kauil](https://github.com/Robots-de-Rescate/Kauil_STM32/tree/master/Source/MD03): This module on the STM32 code for Kauil is in charge of controlling the motors, we think a very similar API should be implemented to control Xaac motors from USB but which instead sends commands to the Sabertooth or Kangaroo board.
+
+[Encoders module for Kauil](https://github.com/Robots-de-Rescate/Kauil_STM32/tree/master/Source/Encoders): This module reads the quadrature encoders found on Kauil, maybe it can be adapted to work on Xaac, or maybe it should be replaced by the functionality from the Kangaroo boards.
+
+### Progress:
