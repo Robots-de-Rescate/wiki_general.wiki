@@ -9,31 +9,31 @@ The proceadure required to create a new module for the system using Keil is desc
 - Create a folder /Sources with a meaningful name (in this example we will use *newModuleName*).
 - Create files named *newModuleName*.c and *newModuleName*.h inside the folder (for the code too compile your *newModuleName*.c must include *newModuleName*.h).
 - Right click the target name and click on Manage Project Items:
-![Manage Project Items](README.img/AddModule1.jpg)
+![Manage Project Items](Adding-new-modules-to-the-STM32-code/AddModule1.jpg)
 
 - Click on the Add new item on the groups column:
-![Add new group](README.img/AddModule2.jpg)
+![Add new group](Adding-new-modules-to-the-STM32-code/AddModule2.jpg)
 
 - Type the name of the new module:
-![Manage Project Items](README.img/AddModule3.jpg)
+![Manage Project Items](Adding-new-modules-to-the-STM32-code/AddModule3.jpg)
 
 - Click on the Add files button and select the file *newModuleName*.c that was created before, then click Ok:
-![Add files...](README.img/AddModule4.jpg)
+![Add files...](Adding-new-modules-to-the-STM32-code/AddModule4.jpg)
 
 - Go to Target preferences:
-![Add files...](README.img/AddModule5.jpg)
+![Add files...](Adding-new-modules-to-the-STM32-code/AddModule5.jpg)
 
 - Click the button beside Include paths:
-![Add files...](README.img/AddModule6.jpg)
+![Add files...](Adding-new-modules-to-the-STM32-code/AddModule6.jpg)
 
 - Add a path to the folder *newModuleName*, be sure to check the path is relative and not absolute:
-![Add files...](README.img/AddModule7.jpg)
+![Add files...](Adding-new-modules-to-the-STM32-code/AddModule7.jpg)
 
 Now write the code for the module and have fun debugging :)
 
 ### Adding a new module using Linux:
 
-To add a new module on Linux it's enough to create the folder and add the .c and .h files as described in the introduction, the make file will find them and compile and link them automatically. But, because Linux is not the main development platform we have to follow the [windows procedure]() using a windows machine or Keil installed with wine in order to update the project files, otherwise the rest of the team using windows won't be able to compile nor link your code.
+To add a new module on Linux it's enough to create the folder and add the .c and .h files as described in the introduction, the make file will find them and compile and link them automatically. But, because Linux is not the main development platform we have to follow the [windows procedure](https://github.com/Robots-de-Rescate/wiki_general/wiki/Adding-new-modules-to-the-STM32-code#adding-a-new-module-using-windows) using a windows machine or Keil installed with wine in order to update the project files, otherwise the rest of the team using windows won't be able to compile nor link your code.
 
 
 Coding standards
