@@ -1,20 +1,33 @@
-In order to participate in the team, you should understand how ROS, Git and Linux works. Here are listed some tutorials that you can complete for understanding the basics. 
+This page lists some of the tutorials we have or links to the ones we think will help you gain some understanding of related issues to the team. The most basic skills someone in the team needs to know are Linux, Git and ROS, but several other more technical tutorials are listed too.
 
 ## Linux
-[Linux tutorial 1](http://www.ee.surrey.ac.uk/Teaching/Unix/)
+[Linux](http://en.wikipedia.org/wiki/Linux) is the operating system we use on our robots, it's free and has a very permissive licence which makes it ideal for experimentation and educational purposes. There are a lot of Linux versions but we recommend installing Ubuntu, there are also a lot of ways to install it depending on your machine or several other factors this is why we recommend reading the [official Ubuntu installation guide](https://help.ubuntu.com/community/Installation) (**Note:** Our computers run Ubuntu natively so if you use a virtual machine then some things may differ or not work properly). These are some resources to get you started using Linux after you have it installed:
 
-[Linux tutorial 2](https://www.edx.org/course/introduction-linux-linuxfoundationx-lfs101x-2#.VKzneMaJnww)
++ [Linux command line Tutorial for Beginners](http://www.ee.surrey.ac.uk/Teaching/Unix/)
++ [Introductory course to Linux](https://www.edx.org/course/introduction-linux-linuxfoundationx-lfs101x-2#.VKzneMaJnww)
 
-It is recommended see all the content of these two tutorials for linux, because they have concepts used in our projects through all their chapters. You could choose one of the two listed, linux tutorial 2 is a better tutorial.
+It is recommended see all the content of these two tutorials for linux, because they have concepts used in our projects through all their chapters. You could choose one of the two listed, *Introductory course to Linux* is a much more complete tutorial. Also in case you forget this [Linux command line Cheat Sheet](http://cli.learncodethehardway.org/bash_cheat_sheet.pdf) is a summary of the most used commands on the terminal.
 
 ## Git
-[Git tutorial 1](http://git-scm.com/book/en/v2): This link is a book that will help you to understand git, chapter 2 is a fast way to understand git. This book is more recommended to read than the git tutorial 2.
 
-[Git tutorial 2](https://try.github.io/levels/1/challenges/1)
+[Git](http://git-scm.com/) is a robust and flexible [distributed version control system](http://en.wikipedia.org/wiki/Distributed_revision_control) that lets us collaborate and keep revisions of our projects. These are some useful resources for learning about it:
 
-[Git tutorial 3](https://www.udacity.com/course/ud775)
++ [Git tutorial 1](http://git-scm.com/book/en/v2): This link is a book that will help you to understand git, section 1.5 explains how to install Git and chapter 2 is a fast way to understand git. This book is more recommended to read than the git tutorial 2.
++ [Git tutorial 2](https://try.github.io/levels/1/challenges/1)
++ [Git tutorial 3](https://www.udacity.com/course/ud775)
 
 ## ROS
-[ROS tutorial 1](http://wiki.ros.org/ROS/Tutorials)
+[ROS](http://www.ros.org/) is a meta operating system that provides a lot of libraries for code commonly used on robots. It facilitates development and communication of processes within the robot. It has a very active community that shares code to make research on different fields.
 
-**Note**: These tutorials are just for knowing the basics. In the team's projects, there might be used some concepts that are not included in the tutorials.
++ [How to install ROS on Ubuntu 14.04](http://wiki.ros.org/indigo/Installation/Ubuntu)
++ [ROS tutorials](http://wiki.ros.org/ROS/Tutorials)
+
+**Note**: These tutorials are just for knowing the basics. In the team's projects, some concepts that are not included in the tutorials might be used, to see how we configure our systems on Kauil please refer to the [Kauil computer configuration guide](Kauil computer configuration).
+
+## STM32
+Working colaborativeley on an embedded systems project like the code for the STM32 is not easy, this is why we have created a set of guides that try to get people started with a similar environment and to explain how the code is organized.
+
+The code for the STM32 for Kauil is found on the [Kauil_STM32](https://github.com/Robots-de-Rescate/Kauil_STM32) repository, and all the source is organized on the `/Source` folder by modules (subfolders) which provide a functionality for the system. The idea is that people should add new modules to the project instead of adding for example, everything to the main function which would end up in a complete and unmanageable mess. Obviously when working on a team coordination is required so that we don't conflict with others' work.
+
++ [How to start developing for Kauil on the STM32 using Windows or Linux](Setting-up-a-development-environment-for-the-STM32)
++ [How to add new modules to the code for the STM32](Adding-new-modules-to-the-STM32-code)
