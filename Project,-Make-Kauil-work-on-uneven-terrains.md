@@ -10,7 +10,7 @@ To get the sensor data, the [Orientation module](https://github.com/Robots-de-Re
 
 Sending the data can be the trickiest part, we need to generalize the communication protocol to support more data types so maybe a variable length type of packets should be implemented on the ROS_USB module, this will require us to modify several other modules that use the communication module as well as the STM32_USB ROS node.
 
-Finally to display this data the Odometry ROS node has to be changed to recieve the full quaternion, once its done we think gmapping will be capable of manipulating data to keep mapping while the robot is tilted.
+Finally to display this data the [Odometry](https://github.com/Robots-de-Rescate/Kauil_ROS/tree/master/odometry) ROS node has to be changed to receive the full quaternion, once its done we think that because [gmapping](http://wiki.ros.org/gmapping) uses the [tf](http://wiki.ros.org/tf) ROS package, it will be capable of manipulating data to keep mapping while the robot is tilted without major changes, as long as we send the appropriate transform by modifying the [tf broadcaster](http://wiki.ros.org/tf/Tutorials/Writing%20a%20tf%20broadcaster%20%28C%2B%2B%29) found on our odometry node.
 
 ### Skills required:
 
