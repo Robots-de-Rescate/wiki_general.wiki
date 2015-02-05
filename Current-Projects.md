@@ -6,7 +6,7 @@ If you are writing a new project page please use the [Project page template](Pro
 
 * **[Improve the odometry of Kauil](Project,-Improve-the-odometry-of-Kauil):** Calibration of the magnetometer and experimetal calculaton of the transmission constants, in order to fix the accuracy of the odometry. (low level C, STM32F3 microcontroller, ROS)
 
-* **[Project,-Make-Kauil-work-on-uneven-terrains-too](Project,-Make-Kauil-work-on-uneven-terrains-too):** We need to make Kauil more robust so that it can work on uneven terrains, as opposed to flat surfaces which is what is currently does. (low level C, STM32F3 microcontroller, ROS, Python)
+* **[Make Kauil work on uneven terrains](Project,-Make-Kauil-work-on-uneven-terrains):** We need to make Kauil more robust so that it can work on uneven terrains, as opposed to flat surfaces which is what is currently does. (low level C, STM32F3 microcontroller, ROS, Python)
 
 * **[Read the charge of the batteries from the STM32:](Project,-Monitor-battery-status-from-the-STM32)** Implement the programming needed on the STM32 in order to measure the voltage of each battery by using the circuit designed in the PCB Kauil v.2. (low level C, STM32F3 microcontroller, ROS, Python)
 
