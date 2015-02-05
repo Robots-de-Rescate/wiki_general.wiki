@@ -23,3 +23,5 @@ If you are writing a new project page please use the [Project page template](Pro
 * **[Update the mechanical design of Xaac](Project,-Update-the-mechanical-design-of-Xaac):** Revisit the mechanical design of the robot, so the repository has exactly what will be assembled. (CATIA, Physics)
 
 * **[Implement low level programming on STM32 for Xaac](Project,-Implement-low-level-programming-on-STM32-for-Xaac):** Use the existing STM32 repository as reference, create a new one with code necessary for Xaac, this means implementing the communication with the sabertooth boards for speed control, and the kangroo boards for position control (Low level C programming, STM32 development).
+
+* **[Design the electronic system for Xaac](Project,-Design-the-electronic-system-for-Xaac):** We need to create a new PCB for Xaac based on the PCB we created for Kauil.
