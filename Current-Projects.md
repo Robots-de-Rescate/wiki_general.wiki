@@ -6,6 +6,8 @@ If you are writing a new project page please use the [Project page template](Pro
 
 * **[Improve the odometry of Kauil](Project,-Improve-the-odometry-of-Kauil):** Calibration of the magnetometer and experimetal calculaton of the transmission constants, in order to fix the accuracy of the odometry. (low level C, STM32F3 microcontroller, ROS)
 
+* **[Project,-Make-Kauil-work-on-uneven-terrains-too](Project,-Make-Kauil-work-on-uneven-terrains-too):** We need to make Kauil more robust so that it can work on uneven terrains, as opposed to flat surfaces which is what is currently does. (low level C, STM32F3 microcontroller, ROS, Python)
+
 * **[Read the charge of the batteries from the STM32:](Project,-Monitor-battery-status-from-the-STM32)** Implement the programming needed on the STM32 in order to measure the voltage of each battery by using the circuit designed in the PCB Kauil v.2. (low level C, STM32F3 microcontroller, ROS, Python)
 
 * **[Read the temperature sensor from the STM32:](Project,-Read-the-temperature-sensor-from-the-STM32)** Add to the code on the STM32 the required to read the sensor MLX90620, and update the ROS node to read from the STM32 and not an Arduino Mega. (low level C, STM32F3 microcontroller, ROS, Python)
@@ -24,4 +26,4 @@ If you are writing a new project page please use the [Project page template](Pro
 
 * **[Implement low level programming on STM32 for Xaac](Project,-Implement-low-level-programming-on-STM32-for-Xaac):** Use the existing STM32 repository as reference, create a new one with code necessary for Xaac, this means implementing the communication with the sabertooth boards for speed control, and the kangroo boards for position control (Low level C programming, STM32 development).
 
-* **[Design the electronic system for Xaac](Project,-Design-the-electronic-system-for-Xaac):** We need to create a new PCB for Xaac based on the PCB we created for Kauil.
+* **[Design the electronic system for Xaac](Project,-Design-the-electronic-system-for-Xaac):** We need to create a new PCB for Xaac based on the PCB we created for Kauil (Basic electronics, PCB layout software).
