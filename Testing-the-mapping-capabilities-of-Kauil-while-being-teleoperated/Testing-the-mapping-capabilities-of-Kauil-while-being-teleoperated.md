@@ -8,7 +8,7 @@ The objective of these tests was to gather experimental data to be able to fix a
 
 The objective of this test was to see how accurate was Kauil when trying to map zones that required the robot to rotate several times and that had uneven room shapes. The surface was always flat, and the peace of movement was rather slow.
 
-Watch this [Youtube video](https://www.youtube.com/watch?v=WqczNgNx1kI&feature=em-upload_owner) for obtaining a  description of how was made this first test.
+Watch this [Youtube video](https://www.youtube.com/watch?v=WqczNgNx1kI&feature=em-upload_owner) to see a detailed recording of the experiment.
 
 #### Testing environment
 
@@ -24,13 +24,17 @@ For this test we used Kauil with batteries for almost everything except the comp
 
 #### Results
 
-The following image shows the resulting map created by the system, the red arrows represent the last 100 positions captured by the odometry algorithm and are inside the lab, the starting point was on the far left outside of the lab, in front of the biomedics lab, to the right the beginning of the hall can be seen, and to the bottom the humanoid robotics lab is located.
+The following image shows the resulting map created by the system, the red arrows represent the last 100 positions captured by the odometry algorithm.
 
 ![First test](Testing-the-mapping-capabilities-of-Kauil-while-being-teleoperated/Test1.png)
 
+The following image has a more detailed description of the results obtained:
+
+![First test annotated](Testing-the-mapping-capabilities-of-Kauil-while-being-teleoperated/Test1Annotated.png)
+
 This test shows that mapping works considerably well on flat surfaces, compared to older tests, this one shows that the use of the magnetometer to get orientation information really improved the reliability of the robot when doing rotations. 
 
-But it's still not perfect, when doing rotations the error between the estimated angle and the real angle increases as the robot moves, when the map updates most of the time it's able to join the new laser scan information to the older one, correct the orientation and put it on the /map frame, but this does not happen when there is not in enough information in the previous scan to match the new scan to the map, and sadly this is what happens when entering a new room, the first scan does not contain enough redundant information to let the algorithm correct the orientation of it, then the probability of this part being misoriented is very high, and after that it will be used to correct the orientation of further scans inside that room because is the only preexisting information. 
+But it's still not perfect, when doing rotations the error between the estimated angle and the real angle increases as the robot moves (in the video above you can see how the laser scan and the map start to differ on minute 1:30 for example), when the map updates most of the time it's able to join the new laser scan information to the older one, correct the orientation and put it on the /map frame, but this does not happen when there is not in enough information in the previous scan to match the new scan to the map, and sadly this is what happens when entering a new room (for example at 18:30 minutes on the video), the first scan does not contain enough redundant information to let the algorithm correct the orientation of it, then the probability of this part being misoriented is very high, and after that it will be used to correct the orientation of further scans inside that room because is the only preexisting information. 
 
 This happened in this test when entering the lab (the room with the red arrows), this room should be perpendicular to the wall but the error on the orientation led to the first scan not being corrected, in the end when the robot returned to the door  some problems can be seen because the algorithm could not figure out how to match the scans to the existing information.
 
