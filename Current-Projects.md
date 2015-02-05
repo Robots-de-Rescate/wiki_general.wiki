@@ -1,5 +1,3 @@
-#Current Projects
-
 Right now, the team has got two main robots, the first one is Kauil for which the mechanics are already completed as well as the electronics and most of the programming, so it can be a platform for algorithm testing or trying to add other sensors. The second robot is Xaac, it is still at early stages of development and the main goal for it to fix some mobility problems we found while using Kauil. Next we list the tasks, that we think can lead us to accomplish our goals successfully.
 
 If you are writing a new project page please use the [Project page template](Project-page-template) as an example, click on edit page and copy its source to a new one and modify it accordingly.
