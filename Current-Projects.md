@@ -20,14 +20,14 @@ If you are writing a new project page please use the [Project page template](Pro
 
 * **[Upgrade the distributions of ROS and Ubuntu](Project,-Upgrade-the-distributions-of-ROS-and-Ubuntu):** Some of the components of the current code are outdated, it's important to check compatibility and try or best to upgrade (Linux, ROS, High level programming).
 
-* **[Replace the hard drive of Kauil](Project,-Replace-the-hard-drive-of-Kauil):** Replace the hard drive of the intel computer that Kauil has for a solid state-drive for improving performance against physical shock.
+* **[Replace the hard drive of Kauil](Project,-Replace-the-hard-drive-of-Kauil):** Replace the hard drive of the Intel computer that Kauil has for a solid state-drive for improving performance against physical shock.
 
-* **[Buy a power source for Kauil](Project,-Buy-a-power-source-for-Kauil):** Byiong a power source would let us test things for longer periods of time without worrying for the batteries over discharging or wearing them out.
+* **[Buy a power source for Kauil](Project,-Buy-a-power-source-for-Kauil):** Buying a power source would let us test things for longer periods of time without worrying for the batteries over discharging or wearing them out.
 
 * **[Modify the boot process of Kauil](Project,-Modify-the-boot-process-of-Kauil):** The power consumption of the computer that kauil has, is limiting the time of operation of the robot, by disabling the GUI of the computer the power consumption could decrease (Linux).
 
 * **[Update the mechanical design of Xaac](Project,-Update-the-mechanical-design-of-Xaac):** Revisit the mechanical design of the robot, so the repository has exactly what will be assembled. (CATIA, Physics)
 
-* **[Implement low level programming on STM32 for Xaac](Project,-Implement-low-level-programming-on-STM32-for-Xaac):** Use the existing STM32 repository as reference, create a new one with code necessary for Xaac, this means implementing the communication with the sabertooth boards for speed control, and the kangroo boards for position control (Low level C programming, STM32 development).
+* **[Implement low level programming on STM32 for Xaac](Project,-Implement-low-level-programming-on-STM32-for-Xaac):** Use the existing STM32 repository as reference, create a new one with code necessary for Xaac, this means implementing the communication with the Sabertooth boards for speed control, and the kangroo boards for position control (Low level C programming, STM32 development).
 
 * **[Design the electronic system for Xaac](Project,-Design-the-electronic-system-for-Xaac):** We need to create a new PCB for Xaac based on the PCB we created for Kauil (Basic electronics, PCB layout software).
