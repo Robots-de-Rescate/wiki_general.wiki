@@ -22,6 +22,8 @@ If you are writing a new project page please use the [Project page template](Pro
 
 * **[Replace the hard drive of Kauil](Project,-Replace-the-hard-drive-of-Kauil):** Replace the hard drive of the intel computer that Kauil has for a solid state-drive for improving performance against physical shock.
 
+* **[Buy a power source for Kauil](Project,-Buy-a-power-source-for-Kauil): Byiong a power source would let us test things for longer periods of time without worrying for the batteries over discharging or wearing them out.
+
 * **[Modify the boot process of Kauil](Project,-Modify-the-boot-process-of-Kauil):** The power consumption of the computer that kauil has, is limiting the time of operation of the robot, by disabling the GUI of the computer the power consumption could decrease (Linux).
 
 * **[Update the mechanical design of Xaac](Project,-Update-the-mechanical-design-of-Xaac):** Revisit the mechanical design of the robot, so the repository has exactly what will be assembled. (CATIA, Physics)
