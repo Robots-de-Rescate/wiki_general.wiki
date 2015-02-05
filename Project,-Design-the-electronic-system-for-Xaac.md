@@ -20,7 +20,7 @@ Finally at the end of Kauil's PCB design process we found out DipTrace's 300 pin
 
 **Basic electronics:** Not much circuit analysis is required to design the PCB because they are mostly digital signals, analog sections don't need much change from the existing ones.
 
-*PCB design and layout:** You will need to learn how to use a PCB layout software, DipTrace and KiCad have a lot of resources on the web for this. You will need to know how to create new components, a new library, create schematic files and convert them to a PCB file, position components and create labels with ref numbers and values to ease the soldering of the board.
+**PCB design and layout:** You will need to learn how to use a PCB layout software, DipTrace and KiCad have a lot of resources on the web for this. You will need to know how to create new components, a new library, create schematic files and convert them to a PCB file, position components and create labels with ref numbers and values to ease the soldering of the board.
 
 ### Relevant repositories, or sections of code
 
