@@ -1,10 +1,12 @@
-A lot of times communication is lost with the robot, or the system stalls abut keeps moving without answering to stop commands forcing us to disconnect the batteries of Kauil which is not a good practice, we want to implement an emergency stop that just issues the command required to stop the motors without restarting everything.
+A lot of times communication is lost with the robot, or the system stalls but Kauil keeps moving without answering to stop commands forcing us to disconnect the batteries which is not a good practice, we want to implement an emergency stop that just issues the command required to stop the motors without restarting everything.
 
 **People currently working on this**: No one.
 
 ### Proposed solution:
 
-To implement this we need to add an interrupt on the PC8 pin that calls the function from the [MD03 module] that makes the speed of both motors 0. Sending a message using the ROS_USB module telling an emergency stop happened would be a nice addition but is not strictly required.
+To implement this we need to add an interrupt on the PC8 pin that calls the function from the [MD03 module](https://github.com/Robots-de-Rescate/Kauil_STM32/tree/master/Source/MD03) that makes the speed of both motors 0. Sending a message using the [ROS_USB module](https://github.com/Robots-de-Rescate/Kauil_STM32/tree/master/Source/ROS_USB) telling an emergency stop happened would be a nice addition but is not strictly required.
+
+We also need to add an actual button to the robot, the circuitry for it is ready in the [Kauil_PCB](https://github.com/Robots-de-Rescate/Kauil_PCB) design but we need to connect the actual button to the 2 pins on the board.
 
 ### Skills required:
 
