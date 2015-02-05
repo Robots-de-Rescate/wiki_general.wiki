@@ -32,6 +32,9 @@ The following image has a more detailed description of the results obtained:
 
 ![First test annotated](Testing-the-mapping-capabilities-of-Kauil-while-being-teleoperated/Test1Annotated.png)
 
+[Inkscape's SVG file](Testing-the-mapping-capabilities-of-Kauil-while-being-teleoperated/Test1Annotated.svg)
+
+
 This test shows that mapping works considerably well on flat surfaces, compared to older tests, this one shows that the use of the magnetometer to get orientation information really improved the reliability of the robot when doing rotations. 
 
 But it's still not perfect, when doing rotations the error between the estimated angle and the real angle increases as the robot moves (in the video above you can see how the laser scan and the map start to differ on minute 1:30 for example), when the map updates most of the time it's able to join the new laser scan information to the older one, correct the orientation and put it on the /map frame, but this does not happen when there is not in enough information in the previous scan to match the new scan to the map, and sadly this is what happens when entering a new room (for example at 18:30 minutes on the video), the first scan does not contain enough redundant information to let the algorithm correct the orientation of it, then the probability of this part being misoriented is very high, and after that it will be used to correct the orientation of further scans inside that room because is the only preexisting information. 
