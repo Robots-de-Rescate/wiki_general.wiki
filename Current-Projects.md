@@ -10,6 +10,8 @@ If you are writing a new project page please use the [Project page template](Pro
 
 * **[Read the charge of the batteries from the STM32:](Project,-Monitor-battery-status-from-the-STM32)** Implement the programming needed on the STM32 in order to measure the voltage of each battery by using the circuit designed in the PCB Kauil v.2. (low level C, STM32F3 microcontroller, ROS, Python)
 
+* **[Implementing an emergency stop button](Project,-implementing-an-emergency-stop-button):** We need an emergency stop button that just sends a command to the MD03 and not just shuts them down. (low level C, STM32F3 microcontroller)
+
 * **[Read the temperature sensor from the STM32:](Project,-Read-the-temperature-sensor-from-the-STM32)** Add to the code on the STM32 the required to read the sensor MLX90620, and update the ROS node to read from the STM32 and not an Arduino Mega. (low level C, STM32F3 microcontroller, ROS, Python)
 
 * **[Add the IP cameras to Kauil through ROS:](Project,-Add-the-IP-cameras-to-Kauil-through-ROS)** Integrate to the system a way of manipulating and getting video from the IP cameras, by using the existing teleoperation node. (ROS, Python or C++)
