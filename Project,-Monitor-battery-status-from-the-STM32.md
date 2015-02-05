@@ -4,7 +4,7 @@ Version 2 of the PCB designed for the Kauil has a circuit to read the voltage of
 
 ### Proposed solution
 
-The new design for the PCB implements hardware that enables us to read all batteries with just one ADC from the microcontroller on the STM32, this is done by using the analog multiplexer [HCF4051BEY](http://www.st.com/web/en/resource/technical/document/datasheet/CD00000384.pdf) that allows us to switch from where the input to the ADC will come, as control signals 3 digital pins are used from the STM32, then an op amp is used so we don't need to worry about the ADC's internal resistance.
+The new design for the [Kauil_PCB](https://github.com/Robots-de-Rescate/Kauil_PCB) implements hardware that enables us to read all batteries with just one ADC from the microcontroller on the STM32, this is done by using the analog multiplexer [HCF4051BEY](http://www.st.com/web/en/resource/technical/document/datasheet/CD00000384.pdf) that allows us to switch from where the input to the ADC will come, as control signals 3 digital pins are used from the STM32, then an op amp is used so we don't need to worry about the ADC's internal resistance.
 
 This all means that code should output binary values on the pins that select the source of measurement (PC0, PC1 and PC2) and read the value from the ADC connected to the output of the op amp (PC3) this shall be done on a regular basis but not as fast as possible, 500ms to 1s should be fine enough, then data read should be sent over USB using the existing communication protocol.
 
