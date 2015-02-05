@@ -25,7 +25,7 @@ Mux6           |  1   |  1  |  0
 
 The proposal is to create a new *Batteries* module for the STM32 that monitors the charge of all batteries, and sends the readings to the computer at constant time intervals so that ROS can interpret them in a higher level. The ROS_USB module currently only sends an ID (char), 2 integers and a float, we think this can handle battery data well by using one of the integers to refer to a measurement index, and the float or other integer to send the actual value of the measurement.
 
-We would also like to start using the Buzzer found on pin PC8 to tell when a battery is very low to prevent it from damaging without people noticing, to do this we just need to call a function that rises the pin to high (having it previously configured it as a digital output). This can be done in the same *Batteries* module or on a new *Buzzer* module.
+We would also like to start using the Buzzer found on pin PF2 to tell when a battery is very low to prevent it from damaging without people noticing, to do this we just need to call a function that rises the pin to high (having it previously configured it as a digital output). This can be done in the same *Batteries* module or on a new *Buzzer* module.
 
 ### Skills required
 
