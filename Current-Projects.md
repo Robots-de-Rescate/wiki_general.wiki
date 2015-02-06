@@ -32,4 +32,4 @@ If you are writing a new project page please use the [Project page template](Pro
 
 * **[Establish the licencing terms of our repositories](Project,-Establish-the-licencing-terms-of-our-repositories): We need to choose licences for all of our repositories depending on the type of content of each of them, its legal status and the institution's too. (Legal advice)
 
-* **[Get sponsors that can provide resources to further the progress of the team](Project,-Get-sponsors-that-can-provide-resources-to-further-the-progress-of-the-team): We need resources so that we can accomplish the goals of the team, this involves a lot of work and time understanding our needs and sharing them with others so we can progress towards accomplishing our goals.
+* **[Get sponsors that can provide resources to further the progress of the team](Project,-Get-sponsors-that-can-provide-resources-to-further-the-progress-of-the-team): We need resources so that we can accomplish the goals of the team, this involves a lot of work and time understanding our needs and sharing them with others so we can progress towards accomplishing our goals. (Communication abilities)
