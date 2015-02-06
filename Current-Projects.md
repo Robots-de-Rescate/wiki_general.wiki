@@ -6,17 +6,19 @@ If you are writing a new project page please use the [Project page template](Pro
 
 * **[Make Kauil work on uneven terrains](Project,-Make-Kauil-work-on-uneven-terrains):** We need to make Kauil more robust so that it can work on uneven terrains, as opposed to flat surfaces which is what is currently does. (low level C, STM32F3 microcontroller, ROS, Python)
 
-* **[Read the charge of the batteries from the STM32:](Project,-Monitor-battery-status-from-the-STM32)** Implement the programming needed on the STM32 in order to measure the voltage of each battery by using the circuit designed in the PCB Kauil v.2. (low level C, STM32F3 microcontroller, ROS, Python)
+* **[Read the charge of the batteries from the STM32](Project,-Monitor-battery-status-from-the-STM32):** Implement the programming needed on the STM32 in order to measure the voltage of each battery by using the circuit designed in the PCB Kauil v.2. (low level C, STM32F3 microcontroller, ROS, Python)
 
 * **[Implementing an emergency stop button](Project,-implementing-an-emergency-stop-button):** We need an emergency stop button that just sends a command to the MD03 and not just shuts them down. (low level C, STM32F3 microcontroller)
 
-* **[Read the temperature sensor from the STM32:](Project,-Read-the-temperature-sensor-from-the-STM32)** Add to the code on the STM32 the required to read the sensor MLX90620, and update the ROS node to read from the STM32 and not an Arduino Mega. (low level C, STM32F3 microcontroller, ROS, Python)
+* **[Read the temperature sensor from the STM32](Project,-Read-the-temperature-sensor-from-the-STM32):** Add to the code on the STM32 the required to read the sensor MLX90620, and update the ROS node to read from the STM32 and not an Arduino Mega. (low level C, STM32F3 microcontroller, ROS, Python)
 
-* **[Add the IP cameras to Kauil through ROS:](Project,-Add-the-IP-cameras-to-Kauil-through-ROS)** Integrate to the system a way of manipulating and getting video from the IP cameras, by using the existing teleoperation node. (ROS, Python or C++)
+* **[Add the IP cameras to Kauil through ROS](Project,-Add-the-IP-cameras-to-Kauil-through-ROS):** Integrate to the system a way of manipulating and getting video from the IP cameras, by using the existing teleoperation node. (ROS, Python or C++)
 
 * **[Integrate a QR detection system that works from ROS](Project,-Integrate-a-QR-detection-system-that-works-from-ROS):** Create the required ROS nodes to be able to decode QR codes from video input coming from various sources, including the IP cameras and webcams (ROS, C++ or Python).
 
 * **[Upgrade the distributions of ROS and Ubuntu](Project,-Upgrade-the-distributions-of-ROS-and-Ubuntu):** Some of the components of the current code are outdated, it's important to check compatibility and try or best to upgrade (Linux, ROS, High level programming).
+
+* **[Fix Kauil's transmission shaft](Project,-Fix-Kauil's-transmission-shaft):** We found that one of the tracks is slipping and does not move while the transmission is, this messes up the odometry and provides erroneous measurements. (Mechanics, manufacturing)
 
 * **[Replace the hard drive of Kauil](Project,-Replace-the-hard-drive-of-Kauil):** Replace the hard drive of the Intel computer that Kauil has for a solid state-drive for improving performance against physical shock.
 
