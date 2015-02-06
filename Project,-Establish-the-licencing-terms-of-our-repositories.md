@@ -14,8 +14,6 @@ In the end we will have a licence file on each repository, specifying the terms 
 
 ### Skills required:
 
-A list of skills required to work on the project
-
 **Knowledge about FOSS Licences:** The FOSS community uses a lot of licences so knowing the basic differences between them and the use cases they get is very important. If we could get any people directly involved with legal affairs we would be very grateful.
 
 ### Relevant repositories, or sections of code
