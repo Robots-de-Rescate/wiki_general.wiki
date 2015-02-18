@@ -28,3 +28,6 @@ In summary the new node should maybe receive the IP of a camera as an argument, 
 [teleoperation node](https://github.com/Robots-de-Rescate/Kauil_ROS/tree/master/teleoperation): This node is in charge of reading commands from the keyboard and publishing the required topics according to them, new keys should be added to move the cameras.
 
 ### Progress
+
+The standalone project of the camera is complete but it needs some adaptations to pass it to the code of Kauil.
+The image data it's not passed by ROS. Before passing the program to Kauil code the tests with the image_transport node will be done.
