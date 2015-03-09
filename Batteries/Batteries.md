@@ -1,4 +1,4 @@
-First of all, it is important to be aware of the damage that the batteries can cause if they aren't used properly, because the batteries can exploit and cause a fire. This batteries should be handled carefully and always have to be supervised when they are being used.
+First of all, it is important to be aware of the damage that the batteries can cause if they aren't used properly, because the batteries can explode and cause a fire. This batteries should be handled carefully and always have to be supervised when they are being used.
 
 
 ![Figure 1](Batteries/ComputerBattery.png)
