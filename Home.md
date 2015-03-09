@@ -44,6 +44,6 @@ A much more in depth explanation of how to work here can be found on the [team's
 
 ## How to join?
 
-To enter the team you must contact the teacher in charge Alejandro Aceves and be a student of the university, people can enter as "Servicio Becario" or "Estancia de investigación" (Which is a type of Topics).
+To enter the team you must contact the teacher in charge Alejandro Aceves and be a student of the university, people can enter as "Servicio Becario" or research internship (Which is a type of Topics).
 
 Then you should choose a project to work on from the [Current Projects](https://github.com/Robots-de-Rescate/wiki_general/wiki/Current-Projects) page, or propose a new one to the teacher in charge and create a page for it, work on the project reporting progress in this page, document the changes done so others can work on top of it an understand what was done (Documentation is a key point of the work in the team, undocumented work might as well go unnoticed), delete the project from the Current Projects page list (maybe keeping the specific Project's page for historical reasons).
