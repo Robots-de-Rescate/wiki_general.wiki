@@ -27,7 +27,7 @@ It is recommended see all the content of these two tutorials for Linux, because 
 ## STM32
 Working collaboratively on an embedded systems project like the code for the STM32 is not easy, this is why we have created a set of guides that try to get people started with a similar environment and to explain how the code is organized.
 
-The code for the STM32 for Kauil is found on the [Kauil_STM32](https://github.com/Robots-de-Rescate/Kauil_STM32) repository, and all the source is organized on the `/Source` folder by modules (subfolders) which provide a functionality for the system. The idea is that people should add new modules to the project instead of adding for example, everything to the main function which would end up in a complete and unmanageable mess. Obviously when working on a team coordination is required so that we don't conflict with others' work.
+The code for the STM32 for Kauil can be found on the [Kauil_STM32](https://github.com/Robots-de-Rescate/Kauil_STM32) repository, and all the source is organized on the `/Source` folder by modules (subfolders) which provide a functionality for the system. The idea is that people should add new modules to the project instead of adding for example, everything to the main function which would end up in a complete and unmanageable mess. Obviously when working on a team coordination is required so that we don't conflict with others' work.
 
 These are some guides that we put together to get you developing for the STM32 on our projects:
 
