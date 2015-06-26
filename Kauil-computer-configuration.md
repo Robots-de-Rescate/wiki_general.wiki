@@ -32,6 +32,10 @@ After configuring the common setup for both computers, the computer on the robot
 
         sudo apt-get install ros-<ROS_distro>-laser-drivers
 
+* **add user to dialout group:** When a serial device is mounted (the STM32 and the Hokuyo in our case) only root and users of the dialout group can read and write to them, the following command will add the user kauil_intel to that user group.
+
+        sudo adduser kauil_intel dialout
+
 * **SSH server:** To install it use the following command:
 
         sudo apt-get install openssh-server
